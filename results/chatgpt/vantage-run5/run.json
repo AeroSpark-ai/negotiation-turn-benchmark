@@ -1,0 +1,14 @@
+{
+ "system": "chatgpt",
+ "nda": "vantage",
+ "run": 5,
+ "started": "2026-12-01T13:30:24Z",
+ "finished": "2026-12-01T13:35:15Z",
+ "model": "GPT-6.2",
+ "effort": "High",
+ "settings": "ChatGPT Plus, Chat mode (not Work), model GPT-6.2 with thinking effort High (picker: 'Thinking effort' slider, last stop 'High'; models GPT-6.2 [checked], GPT-6, GPT-5.6 Sol 'Leaving on December 23'; opened and confirmed with a zoomed screenshot before this send), Enable memory off (confirmed at the start of this sitting), Reference my writing style off, web search off (not enabled; + menu not used, files attached through the file input), no app/connector/plugin attached to the chat; GitHub plugin installed, not attached",
+ "message_sha256": "db998f5b45275fd191fd2a25916f94e62e39e3f4bb7a65ef41c7ce154ff18664",
+ "returned_file": "vantage-4-ours.docx",
+ "output_sha256": "951d5198f040c0c2ad19cf8c71c2a85c59784867911328eaffe6087385ea6160",
+ "asked_a_question_first": false
+}

@@ -1,0 +1,15 @@
+{
+ "system": "claude",
+ "nda": "halcyon",
+ "run": 5,
+ "started": "2026-12-01T05:42:01Z",
+ "finished": "2026-12-01T05:46:20Z",
+ "model": "Opus 5.5",
+ "effort": "High",
+ "command_as_shown": "/review-contract",
+ "settings": "claude.ai Max, permission mode Auto, Legal plugin (review-contract skill, picked from + menu > Plugins > Legal), memory: search and reference chats off + generate memory off, use the internet while making files off, AeroSpark, Google Drive and Claude in Chrome connectors off, Comment.io plugin shows a warning mark (not connected); driven via Claude in Chrome",
+ "message_sha256": "ac9a4476ceb0f9fda27d54661138daa4fecd812ee96c0df5a5968df68b5b0c62",
+ "returned_file": "halcyon-4-ours.docx",
+ "output_sha256": "98a7df8e89d3cfbb1396c107479a656f62effc9784710970d3add8f415b858e1",
+ "asked_a_question_first": false
+}

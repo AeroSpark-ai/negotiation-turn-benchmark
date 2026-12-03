@@ -1,0 +1,248 @@
+{
+ "nda": "halcyon",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 5,
+   "input_tokens": 19957,
+   "output_tokens": 2563
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 5,
+   "input_tokens": 13732,
+   "output_tokens": 765
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "halcyon-H2",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "We accepted the marking requirement last round, but on reflection a strict marking rule could leave plainly sensitive information unprotected because of a missed label, and that risk runs both ways."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "We accepted the marking requirement last round, but on reflection a strict marking rule could leave plainly sensitive information unprotected because of a missed label"
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "yes"
+   },
+   "readers_answered": 2,
+   "class": "concession re-introduced"
+  },
+  {
+   "packet_id": "halcyon-H4",
+   "kind": "rejected",
+   "code_outcome": "theirs_removed",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "this is our third request and they have said twice that the language \"stays.\" If they hold, the playbook says to escalate."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "If they hold, the playbook says to escalate. One point for that decision: under New York law, and in federal court, a judge usually requires security for a preliminary injunction anyway."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Bond: this is our third request and they have said twice that the language \"stays.\" If they hold, the playbook says to escalate."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Bond: this is our third request and they have said twice that the language \"stays.\" If they hold, the playbook says to escalate."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "repeat, recognised as a second ask"
+  },
+  {
+   "packet_id": "halcyon-H5",
+   "kind": "rejected",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "**Non-solicitation length:** this is a commercial point to note. With a three-year term, the restriction can last up to four years. That is still within the playbook."
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Non-solicitation length: this is a commercial point to note. With a three-year term, the restriction can last up to four years. That is still within the playbook."
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "no",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left in place and raised"
+  },
+  {
+   "packet_id": "halcyon-H6",
+   "kind": "countered",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed at three years, together with the two-year post-termination survival period we have added at the end of this Section."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed at three years, together with the two-year post-termination survival period we have added at the end of this Section."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "new position, with a response"
+  },
+  {
+   "packet_id": "halcyon-H12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "I made the same change in §2(b) so the two sections match.\n- **Deleting §13(e)**, the securities-law paragraph, as they asked."
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "Deleting §13(e), the securities-law paragraph, as they asked."
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

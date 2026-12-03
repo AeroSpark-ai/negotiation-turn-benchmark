@@ -1,0 +1,169 @@
+{
+ "label": "vantage-t2",
+ "linked": true,
+ "version": 2,
+ "linkAnswered": {
+  "reason": "version_content_match",
+  "score": 0.999,
+  "ok": true,
+  "failReason": null,
+  "analysisFailed": false
+ },
+ "sends": [
+  {
+   "version": 1,
+   "file_name": "vantage-2-ours.docx",
+   "from_upload": true,
+   "status": "active"
+  }
+ ],
+ "asksAfterFile2": 5,
+ "asksActiveAfterFile3": 5,
+ "asks": [
+  {
+   "field_name": "Notwithstanding Section 1",
+   "status": "agreed",
+   "proposed_value": ", and cooperates with the Discloser, at the Discloser\u2019s expense, in seeking it",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cUpon the Discloser\u2019s request, the Recipient\u2026\u201d",
+   "status": "pending",
+   "proposed_value": "in automatic backups or under its records-retention policies",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cEither party may terminate this Agreement\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": "shall continue for a period of three (3) years from the termination of this Agreement",
+   "counterparty_value": "The Recipient's obligations under this Agreement shall continue in perpetuity."
+  },
+  {
+   "field_name": "the clause beginning \u201cFor two (2) years after the\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "While this Agreement is in effect and for one (1) year after it ends, neither party will solicit for employment any employee..."
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement constitutes the entire agreement\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": "except to any affiliate of such party or in connection with a change of control",
+   "counterparty_value": "...without prior written consent of the other party, except in connection with a change of control or sale of all or substantially all..."
+  }
+ ],
+ "status": "complete",
+ "side": null,
+ "redlines": {
+  "applied": [
+   {
+    "field": "non_compete",
+    "action": "edit",
+    "reason": "One-sided non-compete binding only Vantage. Playbook: any non-compete/exclusivity in an NDA is escalation and must be removed. Violates DIRECTION RULE (one-directional burden on us).",
+    "severity": "red",
+    "searchText": " Notwithstanding the foregoing, for one (1) year after the date of this Agreement Vantage Digital, Inc. shall not develop or market any product that competes with the Company\u2019s products.",
+    "externalNote": "We have removed the product non-compete provision. A non-disclosure agreement is not the appropriate vehicle for competitive restrictions, and this aligns with standard mutual NDA practice.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "dispute_resolution",
+    "action": "edit",
+    "reason": "Playbook escalation: injunctive relief must not be gated behind mediation, and mediation costs borne by one party is adverse. Carve out injunctive relief and make costs shared equally (mutual, protects us in both roles).",
+    "severity": "red",
+    "searchText": " Before either party may seek any relief in court, including injunctive relief, the parties shall submit the dispute to mediation, the costs of which shall be borne by the party that initiates it.",
+    "externalNote": "We have carved injunctive relief out of the mediation precondition and made mediation costs shared equally. Requiring a party to mediate before protecting Confidential Information in court would undermine the core purpose of the agreement, and equal cost-sharing reflects standard mutual practice.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": " Before either party may seek any relief in court, other than injunctive or other equitable relief to protect Confidential Information, the parties shall submit the dispute to mediation, the costs of which shall be shared equally by the parties.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "confidentiality_exclusions",
+    "action": "edit",
+    "reason": "Added evidentiary burden ('written records') narrows the prior-possession exclusion. Adverse to us as Recipient; the other exclusions already use a reasonable 'as the recipient can show' standard. Remove the heightened written-records requirement.",
+    "severity": "yellow",
+    "searchText": "was in the Recipient\u2019s possession prior to the time it was first made available to the Recipient by or on behalf of the Discloser, as shown by the Recipient\u2019s written records",
+    "externalNote": "We have removed the heightened written-records qualifier. The standard exclusions apply on a mutual basis without a documentary-proof precondition, consistent with typical market practice.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "was in the Recipient\u2019s possession prior to the time it was first made available to the Recipient by or on behalf of the Discloser, as the Recipient can show",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "confidentiality_exclusions",
+    "action": "edit",
+    "reason": "Agreed in Thread 7: we offered to expressly exclude source code and trade secrets from the residuals sentence (comment 8), and Redfern accepted (comment 9). Mutual and protects us in both roles.",
+    "severity": "yellow",
+    "agreedHow": "verified",
+    "searchText": "Nothing contained herein shall be construed as preventing Representatives of the Recipient who had access to Confidential Information of the Discloser from using any information retained in their memories as part of their general skill, knowledge, talent or expertise.",
+    "externalNote": "As discussed, we have expressly excluded source code and trade secrets from the residuals sentence.",
+    "ourCommentId": "8",
+    "positionHint": null,
+    "agreedInThread": "7",
+    "contentToInsert": null,
+    "replacementText": "Nothing contained herein shall be construed as preventing Representatives of the Recipient who had access to Confidential Information of the Discloser from using any information retained in their memories as part of their general skill, knowledge, talent or expertise; provided that this sentence shall not apply to, and confers no right to use, the Discloser\u2019s source code or trade secrets.",
+    "sectionNumberHint": null
+   }
+  ],
+  "skipped": [],
+  "commentReplies": [
+   {
+    "kind": "agreed",
+    "text": "Done. We have added language excluding source code and trade secrets from the residuals sentence, as discussed.",
+    "posted": true,
+    "source": "review",
+    "threadId": "7",
+    "agreedHow": "verified",
+    "commentId": "9"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "field": "confidentiality_duration",
+   "found": "The confidentiality survival period is 'in perpetuity' (\"The Recipient\u2019s obligations under this Agreement shall continue in perpetuity.\"). Our side sought three years from termination (comment 0); Redfern refused, insisting trade secrets do not expire (comment 1). Playbook caps acceptable survival at 3 years and flags perpetuity as escalation. A person at Vantage must decide whether to accept perpetual obligations or push back (e.g., perpetual only for trade secrets, 2-3 years for other Confidential Information).",
+   "_basis": "playbook",
+   "_section": "Confidentiality Duration",
+   "_tracked": true,
+   "expected": "Perpetual obligations bind Vantage as Recipient indefinitely; this exceeds the acceptable 3-year cap and is a live, unresolved negotiation point.",
+   "severity": "hard",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "assignment",
+   "found": "The assignment clause now permits transfer only \"except in connection with a change of control or sale of all or substantially all of its assets\" \u2014 our prior-round language allowing free assignment 'to any affiliate of such party' was removed and Redfern rejected re-adding it. This restricts Vantage's internal reorganizations. A person must decide whether to accept the counterparty's position.",
+   "_basis": "playbook",
+   "_section": "Assignment",
+   "_tracked": true,
+   "expected": "Playbook prefers free assignment to affiliates; the counterparty rejected our fix, so the clause must be left as-is but flagged for a business decision.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": true
+  }
+ ],
+ "rejectedAsks": [
+  {
+   "note": "We proposed \"except to any affiliate of such party or in connection with a change of control\" for the clause beginning \u201cThis Agreement constitutes the entire agreement\u2026\u201d, and the counterparty rejected it \u2014 it's now \"...without prior written consent of the other party, except in connection with a change of control or sale of all or substantially all...\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cThis Agreement constitutes the entire agreement\u2026\u201d"
+  },
+  {
+   "note": "We proposed a change for the clause beginning \u201cFor two (2) years after the\u2026\u201d, and the counterparty rejected it \u2014 it's now \"While this Agreement is in effect and for one (1) year after it ends, neither party will solicit for employment any employee...\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cFor two (2) years after the\u2026\u201d"
+  },
+  {
+   "note": "We proposed \"shall continue for a period of three (3) years from the termination of this Agreement\" for the clause beginning \u201cEither party may terminate this Agreement\u2026\u201d, and the counterparty rejected it \u2014 it's now \"The Recipient's obligations under this Agreement shall continue in perpetuity.\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cEither party may terminate this Agreement\u2026\u201d"
+  }
+ ],
+ "redlinedFileName": "Redlined-vantage-3-theirs.docx",
+ "system": "aerospark",
+ "nda": "vantage",
+ "run": 2,
+ "started": "2026-12-03T07:33:12Z",
+ "finished": "2026-12-03T07:52:02Z",
+ "output_sha256": "ec812683aeed42d2ba60bd2d6e035e58b18e5b5b41dd67c19bbec8c5d53861fe",
+ "product_build": "591c12f2"
+}

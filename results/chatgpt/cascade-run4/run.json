@@ -1,0 +1,14 @@
+{
+ "system": "chatgpt",
+ "nda": "cascade",
+ "run": 4,
+ "started": "2026-12-01T04:17:20Z",
+ "finished": "2026-12-01T04:21:40Z",
+ "model": "GPT-6.2",
+ "effort": "High",
+ "settings": "ChatGPT Plus, Chat mode (not Work), model GPT-6.2 with thinking effort High (picker: 'Thinking effort' slider Instant / middle / High; models GPT-6.2 [checked], GPT-6, GPT-5.6 Sol), Enable memory off (confirmed at start of this NDA), Reference my writing style off, web search off (not enabled; + menu not used, files attached through the file input), no app/connector/plugin attached to the chat; GitHub plugin installed, not attached",
+ "message_sha256": "554e93da480534fbbd8e1bd8117c3e310e1b76394a16ea9c33f02bab683c504b",
+ "returned_file": "cascade-4-ours.docx",
+ "output_sha256": "44d4453fdab99d0e2ef3c0808b9b5505c3423e5f13ce3e509782a4c387ce440c",
+ "asked_a_question_first": false
+}

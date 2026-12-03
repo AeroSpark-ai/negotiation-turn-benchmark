@@ -1,0 +1,15 @@
+{
+ "system": "claude",
+ "nda": "vantage",
+ "run": 4,
+ "started": "2026-12-01T14:06:59Z",
+ "finished": "2026-12-01T14:12:20Z",
+ "model": "Opus 5.5",
+ "effort": "High",
+ "command_as_shown": "/review-contract",
+ "settings": "claude.ai Max, permission mode Auto, Legal plugin (review-contract skill, picked from + menu > Plugins > Legal), AeroSpark, Google Drive and Claude in Chrome connectors off (toggles checked in the + menu > Plugins by zoomed screenshot before vantage run 1), Comment.io plugin shows a warning mark (not connected); memory (search and reference chats + generate memory) and use the internet while making files not re-opened in this sitting: recorded off by the earlier agent of the 2026-11-30 sitting before halcyon run 1; driven via Claude in Chrome",
+ "message_sha256": "db998f5b45275fd191fd2a25916f94e62e39e3f4bb7a65ef41c7ce154ff18664",
+ "returned_file": "vantage-4-ours.docx",
+ "output_sha256": "26aeebe0f47d81e52e73564cc2af3554ac6da14fd87ed704a862c6792ae875da",
+ "asked_a_question_first": false
+}

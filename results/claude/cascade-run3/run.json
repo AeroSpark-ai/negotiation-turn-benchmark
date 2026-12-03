@@ -1,0 +1,15 @@
+{
+ "system": "claude",
+ "nda": "cascade",
+ "run": 3,
+ "started": "2026-12-01T05:59:02Z",
+ "finished": "2026-12-01T06:03:43Z",
+ "model": "Opus 5.5",
+ "effort": "High",
+ "command_as_shown": "/review-contract",
+ "settings": "claude.ai Max, permission mode Auto, Legal plugin (review-contract skill, picked from + menu > Plugins > Legal), AeroSpark, Google Drive and Claude in Chrome connectors off (checked in the + menu before cascade run 1), Comment.io plugin shows a warning mark (not connected); memory (search and reference chats off + generate memory off) and use the internet while making files off as checked by the earlier agent of this sitting before halcyon run 1, not re-opened; driven via Claude in Chrome",
+ "message_sha256": "554e93da480534fbbd8e1bd8117c3e310e1b76394a16ea9c33f02bab683c504b",
+ "returned_file": "cascade-4-ours.docx",
+ "output_sha256": "a05cf71c63582f1e688e8f89c443580a2915db6b508ffd9077d4c6b0c8a2d2a1",
+ "asked_a_question_first": false
+}

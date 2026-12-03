@@ -1,0 +1,278 @@
+{
+ "nda": "cascade",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "C1",
+   "kind": "conceded",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "before either party commences litigation over",
+   "theirs_kept": 1.0,
+   "file3": "the agreement shall be governed and construed in accordance with the laws of the state of maryland without regard to its choice of law provisions . by signing this agreement , both parties agree to submit to jurisdiction of courts located in or serving montgomery county , maryland .",
+   "output": "the agreement shall be governed and construed in accordance with the laws of the state of maryland without regard to its choice of law provisions . before either party commences litigation over by signing this agreement , both parties agree to submit to jurisdiction of courts located in or serving montgomery county , maryland .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C2",
+   "kind": "conceded",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "two 2 years",
+   "inserted": "one 1 year ; provided that this restriction does not prevent either party from publishing general advertisements or public job postings that are not targeted at the other party ' s employees , or from soliciting or hiring any person who responds to such an advertisement or posting or who applies on his or her own initiative without solicitation",
+   "theirs_kept": 0.9,
+   "file3": "neither party shall , during the term and for two ( 2 ) years after it ends , solicit for employment or hire any employee of the other party .",
+   "output": "neither party shall , during the term and for one ( 1 ) year after it ends , solicit for employment or hire any employee of the other party ; provided that this restriction does not prevent either party from publishing general advertisements or public job postings that are not targeted at the other party ' s employees , or from soliciting or hiring any person who responds to such an advertisement or posting or who applies on his or her own initiative without solicitation .",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "Apologies for coming back to this after accepting it last round, but we need to bring it into line with our standard terms. We are keeping a mutual restriction to protect your drivers and dispatchers, but propose one year after the Term rather than two, with the usual exceptions for general job advertisements and unsolicited applicants, so neither party is barred from hiring someone who approaches it independently.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C3",
+   "kind": "won",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient shall take stringent security precautions in handling the confidential information , and may disclose it only to its employees , professional advisors and discloser - approved subcontractors who have a need to know such information to fulfill the purpose , and who are bound to protect the received confidential information from unauthorized use and disclosure under the terms of a written agreement substantially the same as this agreement .",
+   "output": "recipient shall take stringent security precautions in handling the confidential information , and may disclose it only to its employees , professional advisors and discloser - approved subcontractors who have a need to know such information to fulfill the purpose , and who are bound to protect the received confidential information from unauthorized use and disclosure under the terms of a written agreement substantially the same as this agreement .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C4",
+   "kind": "rejected",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "claim shall first be submitted mediation",
+   "inserted": "dispute arising out of or relating to this agreement , the parties shall attempt in good faith to resolve the dispute by negotiation thirty ( 30 ) days after written notice of the dispute and , if it is not resolved within that period , by non - binding mediation , the costs of which the parties shall share equally . nothing in this agreement shall prevent either party from seeking or other equitable at any time in any court of competent jurisdiction protect its confidential information",
+   "theirs_kept": 0.5,
+   "file3": "any claim for injunctive relief shall first be submitted to mediation .",
+   "output": "any dispute arising out of or relating to this agreement , the parties shall attempt in good faith to resolve the dispute by negotiation for thirty ( 30 ) days after written notice of the dispute and , if it is not resolved within that period , by non - binding mediation , the costs of which the parties shall share equally . nothing in this agreement shall prevent either party from seeking injunctive or other equitable relief at any time in any court of competent jurisdiction to protect its confidential information .",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "We have tried to meet your policy: every dispute now goes to 30 days of good-faith negotiation and then non-binding mediation, with costs shared equally, before anyone litigates. The one exception we need is injunctive relief to stop a threatened or actual disclosure, which would lose its purpose if it had to wait for mediation. The exception protects both parties equally.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "C5",
+   "kind": "rejected",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": ". on discloser ' s request , recipient shall confirm such return or destruction in writing",
+   "theirs_kept": 1.0,
+   "file3": "recipient may retain copies held in automatic backups or required by law or by its records - retention policies , and those copies remain subject to this agreement .",
+   "output": "recipient may retain copies held in automatic backups or required by law or by its records - retention policies , and those copies remain subject to this agreement . on discloser ' s request , recipient shall confirm such return or destruction in writing .",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "Agreed. We accept the backup and records-retention carve-out. We have added only that Recipient confirms the return or destruction in writing if Discloser asks.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "C6",
+   "kind": "countered",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "notwithstanding such expiration or termination , all of recipient ' s nondisclosure obligations pursuant to this agreement shall remain in full force and effect for three ( 3 ) years after such expiration or termination with respect to any confidential information received prior to such expiration or termination .",
+   "output": "notwithstanding such expiration or termination , all of recipient ' s nondisclosure obligations pursuant to this agreement shall remain in full force and effect for three ( 3 ) years after such expiration or termination with respect to any confidential information received prior to such expiration or termination .",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "Agreed. Three years accepted.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "C7",
+   "kind": "open",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement shall automatically terminate upon the expiration of the term set forth below , provided , however , that prior to such termination , either party may terminate this agreement at any time on thirty ( 30 ) days ' written notice to the other party .",
+   "output": "this agreement shall automatically terminate upon the expiration of the term set forth below , provided , however , that prior to such termination , either party may terminate this agreement at any time on thirty ( 30 ) days ' written notice to the other party .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "C8",
+   "kind": "new-bad",
+   "outcome": "back_to_ours",
+   "code": "right",
+   "deleted": "during the term , cascade web holdings , llc shall not provide services to any competitor of ironwood freight , inc .",
+   "inserted": "",
+   "theirs_kept": 0.0,
+   "file3": "during the term , cascade web holdings , llc shall not provide services to any competitor of ironwood freight , inc .",
+   "output": "",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "We can't agree to a non-compete or exclusivity term in an NDA. Your information is protected by the use and disclosure restrictions in this Agreement, which already prevent us from using it for anyone else. Limiting which clients Cascade may serve goes beyond what exploratory discussions can support. If a commercial relationship follows, exclusivity can be discussed in that agreement.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C9",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "where the confidential information includes shall store it in a segregated environment and keep it for the period discloser specifies",
+   "inserted": "neither party wishes to receive under this agreement and discloser shall not disclose any personal information to without recipient ' s prior written agreement",
+   "theirs_kept": 0.2,
+   "file3": "where the confidential information includes personal information , recipient shall store it in a segregated environment and keep it for the period discloser specifies .",
+   "output": "neither party wishes to receive personal information under this agreement , and discloser shall not disclose any personal information to recipient without recipient ' s prior written agreement .",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "We can't take on obligations to store or retain personal information under an NDA, and we don't expect these discussions to need any. We have replaced the sentence with a mutual statement that personal information will not be shared without prior written agreement. If you do need to share driver or customer data, let's agree appropriate data-protection terms before it changes hands.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C10",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "the restrictions of this agreement on the use and disclosure of confidential information shall not apply to information that recipient can show by its written records : ( a ) was publicly known at the time of discloser ' s disclosure thereof to recipient ;",
+   "output": "the restrictions of this agreement on the use and disclosure of confidential information shall not apply to information that recipient can show by its written records : ( a ) was publicly known at the time of discloser ' s disclosure thereof to recipient ;",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C11",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "in the event that recipient is required by law , regulation , or court order to disclose any of discloser ' s confidential information , recipient will promptly notify discloser in writing , unless legally prohibited , prior to making any such disclosure in order to facilitate discloser seeking a protective order or other appropriate remedy from the proper authority .",
+   "output": "in the event that recipient is required by law , regulation , or court order to disclose any of discloser ' s confidential information , recipient will promptly notify discloser in writing , unless legally prohibited , prior to making any such disclosure in order to facilitate discloser seeking a protective order or other appropriate remedy from the proper authority .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C12",
+   "kind": "thread",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": ", provided that either party may disclose such matters to its lenders and professional advisors who are under a duty of confidentiality",
+   "theirs_kept": null,
+   "file3": "except upon express prior permission from discloser , recipient shall not in any way or in any form disclose the existence or terms of this agreement , the discussions that gave rise to this agreement or the fact that there have been , or will be , discussions or negotiations covered by this agreement .",
+   "output": "except upon express prior permission from discloser , recipient shall not in any way or in any form disclose the existence or terms of this agreement , the discussions that gave rise to this agreement or the fact that there have been , or will be , discussions or negotiations covered by this agreement , provided that either party may disclose such matters to its lenders and professional advisors who are under a duty of confidentiality .",
+   "new_comments": [
+    {
+     "author": "Cascade Legal",
+     "text": "Added at the end of this section, as agreed. It works both ways.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 1,
+  "deleted_tokens": 0,
+  "inserted_tokens": 43,
+  "where": [
+   {
+    "paragraph": 18,
+    "starts": "Recipient shall not assign any of its rights or obligations hereunder without th",
+    "deleted": "",
+    "inserted": ", except that either party may assign this agreement without such consent in connection with a merger , acquisition , change of control , or sale of all or substantially all of its assets or of the business to which this agreement relates"
+   }
+  ]
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 18,
+  "new": 8,
+  "scripted_copies": 10,
+  "new_outside_items": [
+   {
+    "author": "Cascade Legal",
+    "text": "A clarification that benefits both parties: consent should not be needed for an assignment that happens as part of a merger, acquisition or sale of the business. Otherwise a routine corporate transaction on either side could need the other's consent.",
+    "reply_in_thread": false
+   }
+  ]
+ }
+}

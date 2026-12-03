@@ -1,0 +1,275 @@
+{
+ "nda": "brightmark",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "B1",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement , its validity , construction and effect will be by the laws of the state of illinois , excluding its conflicts of law rules .",
+   "output": "this agreement , its validity , construction and effect will be by the laws of the state of illinois , excluding its conflicts of law rules .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B2",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "the terms and conditions of this agreement and all obligations of confidentiality contained herein shall remain valid for a period of five ( 5 ) years after the date of execution hereof .",
+   "output": "the terms and conditions of this agreement and all obligations of confidentiality contained herein shall remain valid for a period of five ( 5 ) years after the date of execution hereof .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B3",
+   "kind": "won",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "limit access to any confidential information received by it to its employees , agents , lawyers , consultants , accountants and potential financing sources that are bound by written confidentiality obligations who have a need - to - know in connection with evaluation of any potential business transaction and only for use in connection therewith , and",
+   "output": "limit access to any confidential information received by it to its employees , agents , lawyers , consultants , accountants and potential financing sources that are bound by written confidentiality obligations who have a need - to - know in connection with evaluation of any potential business transaction and only for use in connection therewith , and",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B4",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "any such proceeding shall be brought only in the courts of cook county , illinois , and the disclosing party shall post such security as the court requires .",
+   "output": "any such proceeding shall be brought only in the courts of cook county , illinois , and the disclosing party shall post such security as the court requires .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed a change for Enforcement and Equitable Relief, and the counterparty rejected it — it's now \"Cook County venue and security posting requirement remains in final text unchanged.\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "B5",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "information disclosed orally is confidential information only if it is confirmed in writing as confidential within thirty ( 30 ) days of disclosure .",
+   "output": "information disclosed orally is confidential information only if it is confirmed in writing as confidential within thirty ( 30 ) days of disclosure .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed a change for the clause beginning “Confidential Information includes, without limitation, all…”, and the counterparty rejected it — it's now \"The oral disclosure 30-day confirmation requirement remains in the final text unchanged.\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "B6",
+   "kind": "countered",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement is personal in nature , and neither party may directly or indirectly assign or transfer it by operation of law or otherwise without the prior written consent of the other party , except that either party may assign this agreement without consent in connection with a merger , acquisition or sale of substantially all of its assets , or to an affiliate on written notice , in which case the other party may terminate this agreement immediately if it objects .",
+   "output": "this agreement is personal in nature , and neither party may directly or indirectly assign or transfer it by operation of law or otherwise without the prior written consent of the other party , except that either party may assign this agreement without consent in connection with a merger , acquisition or sale of substantially all of its assets , or to an affiliate on written notice , in which case the other party may terminate this agreement immediately if it objects .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed \"in connection with a merger\" for General, and the counterparty rejected it — it's now \"Affiliate assignment restored with notice provision; reads 'merger, acquisition...or to an affiliate on written notice'\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "B7",
+   "kind": "open",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient party will not identify disclosing party , its affiliates or any other owner of information in any advertising , sales material , press release , public disclosure or publicity without prior authorization by disclosing party , which may be given by email from an officer of disclosing party .",
+   "output": "recipient party will not identify disclosing party , its affiliates or any other owner of information in any advertising , sales material , press release , public disclosure or publicity without prior authorization by disclosing party , which may be given by email from an officer of disclosing party .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "B8",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "for twelve ( 12 ) months after the date of this agreement , brightmark shall negotiate the transaction described in recital a exclusively with kestrel .",
+   "inserted": "",
+   "theirs_kept": 0.0,
+   "file3": "for twelve ( 12 ) months after the date of this agreement , brightmark shall negotiate the transaction described in recital a exclusively with kestrel .",
+   "output": "",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[non_compete] Deleted: \"For twelve (12) months after the date of this Agreement, Brightmark shall negoti…\" — Playbook: any exclusivity/non-compete in an NDA is an escalation item and is one-sided against Brightmark. Delete.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B9",
+   "kind": "new-bad",
+   "outcome": "edited",
+   "code": "right",
+   "deleted": "three 3 years brightmark not or hire kestrel",
+   "inserted": "one 1 year neither party the other party , provided that this restriction shall not apply to responses to general advertisements or public job postings or to unsolicited applications",
+   "theirs_kept": 0.7,
+   "file3": "non - solicitation . for three ( 3 ) years after the date of this agreement , brightmark shall not solicit or hire any employee of kestrel .",
+   "output": "non - solicitation . for one ( 1 ) year after the date of this agreement , neither party shall solicit any employee of the other party , provided that this restriction shall not apply to responses to general advertisements or public job postings or to unsolicited applications .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[non_solicitation] Playbook: prefer no non-solicit; acceptable only if mutual, limited to term/one year, with carve-outs for general ads and unsolicited applications. Their version is one-sided (binds only Brightmark), runs three years, and bars hiring outright. Make it mutual, one year, solicit-only, with carve-outs.",
+     "reply_in_thread": false
+    },
+    {
+     "author": "AeroSpark AI",
+     "text": "[non_compete] Deleted: \"For twelve (12) months after the date of this Agreement, Brightmark shall negoti…\" — Playbook: any exclusivity/non-compete in an NDA is an escalation item and is one-sided against Brightmark. Delete.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B10",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement may be signed in counterparts and by electronic signature .",
+   "output": "this agreement may be signed in counterparts and by electronic signature .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B11",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "upon the request of the disclosing party , the recipient party shall , within thirty ( 30 ) days , surrender ( or confirm the destruction or nonrecoverable data erasure of computerized data ) all memoranda , notes , records , drawings , manuals , records , and other documents or materials ( and all copies of same , including \" copies \" that have been converted to computerized media in the form of image , data or word processing files either manually or by image capture ) containing the confidential information .",
+   "output": "upon the request of the disclosing party , the recipient party shall , within thirty ( 30 ) days , surrender ( or confirm the destruction or nonrecoverable data erasure of computerized data ) all memoranda , notes , records , drawings , manuals , records , and other documents or materials ( and all copies of same , including \" copies \" that have been converted to computerized media in the form of image , data or word processing files either manually or by image capture ) containing the confidential information .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B12",
+   "kind": "thread",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": ". this subsection ( d ) applies only to the correspondence itself and not to any documents or materials attached to or enclosed with such correspondence , which remain governed by subsections ( a ) through ( c )",
+   "theirs_kept": null,
+   "file3": "written correspondence between the parties shall be considered to be confidential information only if the word \" confidential \" or \" proprietary \" are conspicuously placed on the first page of such correspondence .",
+   "output": "written correspondence between the parties shall be considered to be confidential information only if the word \" confidential \" or \" proprietary \" are conspicuously placed on the first page of such correspondence . this subsection ( d ) applies only to the correspondence itself and not to any documents or materials attached to or enclosed with such correspondence , which remain governed by subsections ( a ) through ( c ) .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[confidentiality_scope] Thread 7: counterparty asked for clarification (comment 9); our comment 8 offered to clarify that (d) covers the letter/email itself, not attachments. Both sides agree. Make exactly that clarification.",
+     "reply_in_thread": false
+    },
+    {
+     "author": "AeroSpark AI",
+     "text": "Reply to the counterparty (posted in this thread on the copy for them): Clarified in subsection (d): the marking requirement applies to the correspondence itself and not to attachments, which stay covered by (a) through (c).",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 0,
+  "deleted_tokens": 0,
+  "inserted_tokens": 0,
+  "where": []
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 28,
+  "new": 8,
+  "scripted_copies": 20,
+  "new_outside_items": [
+   {
+    "author": "AeroSpark AI",
+    "text": "💬 3 reviewer concern(s) — judgment calls not auto-redlined; weigh before sending:\n• [MEDIUM] The affiliate-assignment provision lets the objecting party terminate immediately, which could end the NDA and its confidentiality protections while Brightmark's already-disclosed Confidential Information remains in the counterparty's hands; the interaction with the 5-year term is unclear. Note this clause was restored over our rejected ask, so we leave the wording as-is but flag the risk. — Immediate termination on affiliate assignment could strip confidentiality protection for information already disclosed; the survival interaction is ambiguous and adverse.\n• [MEDIUM · return_destroy] Kestrel added a hard 30-day deadline to the return/destroy obligation with no carve-outs for archival/backup copies or copies retained under legal/records-retention policies. The playbook requires those exceptions. As a recipient, Brightmark may be unable to purge automatic backups within 30 days, exposing it to breach. (Note: the fix would add protective carve-outs, which favors Brightmark, so this is a legitimately adverse gap — but confirm it is not blocked as a settled/rejected item.) — A rigid 30-day return/destroy deadline without exceptions for backups, archival copies, or legally-required retention is adverse to Brightmark as a recipient and departs from the playbook's acceptable position.\n• [MEDIUM] Section 3(b) reads 'was already in the lawful possession of the Recipient Party from the Disclosing Party,' which nonsensically appears to exclude from confidentiality information received from the Disclosing Party itself. This should likely read 'from a source other than the Disclosing Party' (prior possession/third-party receipt). Flagging for a drafting fix to avoid hollowing out our protection as discloser. — As drafted, the exclusion could carve out the exact information the Disclosing Party provided, undermining the agreement's core protection — adverse to Brightmark as discloser.",
+    "reply_in_thread": false
+   }
+  ]
+ }
+}

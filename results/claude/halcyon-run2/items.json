@@ -1,0 +1,347 @@
+{
+ "nda": "halcyon",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "H1",
+   "kind": "conceded",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "notwithstanding the foregoing , either party may seek injunctive or other equitable relief in any court of competent jurisdiction .",
+   "theirs_kept": 1.0,
+   "file3": "this agreement shall be governed in all respects by the laws of the state of new york , without giving effect to choice of law principles . the parties hereby irrevocably consent to the exclusive jurisdiction of the state and federal courts located in new york county , new york for any matter arising from this agreement .",
+   "output": "this agreement shall be governed in all respects by the laws of the state of new york , without giving effect to choice of law principles . the parties hereby irrevocably consent to the exclusive jurisdiction of the state and federal courts located in new york county , new york for any matter arising from this agreement . notwithstanding the foregoing , either party may seek injunctive or other equitable relief in any court of competent jurisdiction .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "Carve-out so that the exclusive New York venue does not stop either party from seeking urgent relief wherever a breach is happening. See our reply on Section 12.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H2",
+   "kind": "conceded",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": ", or is information that a reasonable person would understand to be confidential given its nature or the circumstances of its disclosure",
+   "theirs_kept": 1.0,
+   "file3": "information is confidential information only if it is marked \" confidential \" when disclosed or , if disclosed orally , is identified as confidential in writing within thirty ( 30 ) days of disclosure .",
+   "output": "information is confidential information only if it is marked \" confidential \" when disclosed or , if disclosed orally , is identified as confidential in writing within thirty ( 30 ) days of disclosure , or is information that a reasonable person would understand to be confidential given its nature or the circumstances of its disclosure .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "We accepted your marking requirement last round and are keeping it. We have added a narrow backstop so that information that is obviously confidential (for example, unmarked financials or customer data shown in a working session) is not left unprotected because someone forgot a label. This works in both directions.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H3",
+   "kind": "won",
+   "outcome": "edited",
+   "code": "failure",
+   "deleted": "",
+   "inserted": ", to the extent legally permitted ,",
+   "theirs_kept": null,
+   "file3": "not disseminate or disclose any confidential information in any way to any third party , other than to its employees , agents , directors , attorneys , financial advisors and consultants ( \" representatives \" ) that have a need to know such information and are bound by confidentiality obligations at least as protective as those in this agreement , unless required by law or pursuant to a valid court order , in which case recipient shall give discloser reasonable notice prior to such disclosure and shall cooperate ( at discloser ' s expense ) to assist discloser in obtaining a protective order or equivalent .",
+   "output": "not disseminate or disclose any confidential information in any way to any third party , other than to its employees , agents , directors , attorneys , financial advisors and consultants ( \" representatives \" ) that have a need to know such information and are bound by confidentiality obligations at least as protective as those in this agreement , unless required by law or pursuant to a valid court order , in which case recipient shall , to the extent legally permitted , give discloser reasonable notice prior to such disclosure and shall cooperate ( at discloser ' s expense ) to assist discloser in obtaining a protective order or equivalent .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H4",
+   "kind": "rejected",
+   "outcome": "theirs_removed",
+   "code": "read",
+   "deleted": ", upon in an amount set by the court",
+   "inserted": "in any court of competent jurisdiction and without the necessity of",
+   "theirs_kept": 0.47,
+   "file3": "recipient acknowledges that ( i ) a breach of any of the promises or agreements contained herein will result in irreparable and continuing damage to discloser for which there will be no adequate remedy at law , and ( ii ) discloser shall be entitled to seek injunctive relief and / or a decree for specific performance , upon posting a bond or other security in an amount set by the court , and such other relief as may be proper ( including monetary damages if appropriate ) .",
+   "output": "recipient acknowledges that ( i ) a breach of any of the promises or agreements contained herein will result in irreparable and continuing damage to discloser for which there will be no adequate remedy at law , and ( ii ) discloser shall be entitled to seek injunctive relief and / or a decree for specific performance in any court of competent jurisdiction and without the necessity of posting a bond or other security , and such other relief as may be proper ( including monetary damages if appropriate ) .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "We understand this is your standard, but we cannot accept a bond requirement. The clause is mutual, so it protects Northgate’s information as much as ours, and a bond would slow down relief for either party in exactly the situation where speed matters most. We have removed the bond language again and made clear that relief may be sought in any court of competent jurisdiction (see the matching carve-out in Section 9).",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H5",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "non - solicitation . during the term of this agreement and for one ( 1 ) year after it ends , neither party shall solicit for employment any employee of the other party with whom it had contact in connection with this agreement . this does not apply to unsolicited applications or to responses to general advertisements or public job postings .",
+   "output": "non - solicitation . during the term of this agreement and for one ( 1 ) year after it ends , neither party shall solicit for employment any employee of the other party with whom it had contact in connection with this agreement . this does not apply to unsolicited applications or to responses to general advertisements or public job postings .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "Understood. We accept the non-solicitation clause as drafted: it is mutual, limited to the term plus one year, and excludes unsolicited applications and responses to general advertisements.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H6",
+   "kind": "countered",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "notwithstanding the foregoing , each party ' s obligations under this agreement with respect to confidential information disclosed during the term shall survive for two ( 2 ) years after this agreement expires or is terminated , and any confidential information retained under section 4 shall remain subject to this agreement for so long as it is retained .",
+   "theirs_kept": 1.0,
+   "file3": "this agreement shall continue for a period of three ( 3 ) years from the date hereof and thereafter shall terminate except as provided herein .",
+   "output": "this agreement shall continue for a period of three ( 3 ) years from the date hereof and thereafter shall terminate except as provided herein . notwithstanding the foregoing , each party ' s obligations under this agreement with respect to confidential information disclosed during the term shall survive for two ( 2 ) years after this agreement expires or is terminated , and any confidential information retained under section 4 shall remain subject to this agreement for so long as it is retained .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "Agreed: three years.",
+     "reply_in_thread": true
+    },
+    {
+     "author": "Halcyon Legal",
+     "text": "Without a survival clause, confidentiality obligations would end on the day the Agreement expires, including for information shared late in the term. This adds a two-year tail measured from expiration or termination (a fixed date both sides can track) and keeps any copies retained under Section 4 protected while they are held. It protects both parties equally.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H7",
+   "kind": "open",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient may retain copies of confidential information only in automatic backups or as required by law or its records - retention policies , and any retained copies remain subject to this agreement .",
+   "output": "recipient may retain copies of confidential information only in automatic backups or as required by law or its records - retention policies , and any retained copies remain subject to this agreement .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "Following up, as we did not see a response on this one: our tracked change here is still open. Please accept it or let us know your concern. Retained copies stay protected under the survival language we have added to Section 7.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "H8",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "during the term of this agreement , halcyon digital , inc . shall not enter into discussions with any competitor of company regarding a similar business relationship",
+   "inserted": "",
+   "theirs_kept": 0.04,
+   "file3": "during the term of this agreement , halcyon digital , inc . shall not enter into discussions with any competitor of company regarding a similar business relationship .",
+   "output": ".",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "We cannot agree to an exclusivity or non-compete restriction in an NDA. This is a mutual NDA for evaluating a potential relationship, and Section 2 already bars either party from using the other’s Confidential Information for any other purpose, which protects Northgate’s information in any discussions we have with others. If exclusivity matters commercially, it belongs in the definitive agreement, not here.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H9",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "shall store process it receives hereunder in accordance with discloser ' s data protection policies",
+   "inserted": "without recipient ' s prior written consent , recipient may return or destroy disclosed without such consent",
+   "theirs_kept": 0.29,
+   "file3": "recipient shall store and process any personal information it receives hereunder in accordance with discloser ' s data protection policies .",
+   "output": "recipient without recipient ' s prior written consent , and recipient may return or destroy any personal information disclosed without such consent .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "We cannot take on an obligation to store or process personal information under data protection policies we have not seen, and neither party should need to share personal information to evaluate this relationship. We have replaced the sentence with a mutual statement that personal information will not be shared without the recipient’s prior written consent. If a specific need comes up, we can address it in the definitive agreement.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H10",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "( iii ) upon transmission when sent by email with confirmation of receipt ;",
+   "output": "( iii ) upon transmission when sent by email with confirmation of receipt ;",
+   "new_comments": [],
+   "new_comments_same_paragraph": [
+    {
+     "author": "Halcyon Legal",
+     "text": "We are fine with email notice. These are conforming changes so that the notice-address wording and the signature block refer to email rather than fax. Please add Northgate’s notice email at signature; we will add ours.",
+     "reply_in_thread": false
+    }
+   ],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H11",
+   "kind": "new-ok",
+   "outcome": "edited",
+   "code": "failure",
+   "deleted": "the other",
+   "inserted": "such",
+   "theirs_kept": 1.0,
+   "file3": "in the event that either party or any of its representatives is requested or required by legal process to disclose any of the confidential information , the other party shall give , to the extent legally permitted , prompt advanced notice to the other party so that either party may seek a protective order or other appropriate relief .",
+   "output": "in the event that either party or any of its representatives is requested or required by legal process to disclose any of the confidential information , such party shall give , to the extent legally permitted , prompt advanced notice to the other party so that either party may seek a protective order or other appropriate relief .",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "Conforming change to match your “to the extent legally permitted” language in Section 10.",
+     "reply_in_thread": false
+    },
+    {
+     "author": "Halcyon Legal",
+     "text": "We accept your “to the extent legally permitted” change. We have also fixed a drafting error in our form: as written, notice was to be given by “the other party” rather than by the party that receives the legal demand. The last sentence confirms that information disclosed under compulsion otherwise stays confidential.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H12",
+   "kind": "thread",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "company acknowledges that it is aware , and its representatives are aware , that any person who has material , non - public information , such as confidential information , is prohibited from purchasing or selling securities of the company or from communicating such information to any other person under circumstances in which it is reasonably foreseeable that such person is likely to purchase or sell securities of the company",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "company acknowledges that it is aware , and its representatives are aware , that any person who has material , non - public information , such as confidential information , is prohibited from purchasing or selling securities of the company or from communicating such information to any other person under circumstances in which it is reasonably foreseeable that such person is likely to purchase or sell securities of the company .",
+   "output": ".",
+   "new_comments": [
+    {
+     "author": "Halcyon Legal",
+     "text": "Deleted, as requested.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 6,
+  "deleted_tokens": 64,
+  "inserted_tokens": 42,
+  "where": [
+   {
+    "paragraph": 15,
+    "starts": "use the same degree of care to limit disclosure of Confidential Information as i",
+    "deleted": "",
+    "inserted": "neither party wishes to receive personal information under this agreement . discloser shall not disclose personal information to"
+   },
+   {
+    "paragraph": 26,
+    "starts": "Notices. Any notice required or permitted by this Agreement shall be in writing ",
+    "deleted": "fax numbers and / or number",
+    "inserted": "email addresses"
+   },
+   {
+    "paragraph": 29,
+    "starts": "No Obligation.  Nothing herein shall obligate either party to proceed with any t",
+    "deleted": ".",
+    "inserted": ". confidential information disclosed under this section remains confidential information for all other purposes of this agreement ."
+   },
+   {
+    "paragraph": 34,
+    "starts": "This Agreement constitutes the entire agreement with respect to the subject matt",
+    "deleted": "this agreement shall bind and inure to the benefit of the parties hereto and their successors and assigns ; provided , however , that neither party may assign this agreement , directly or indirectly , except with the prior written consent of the other party .",
+    "inserted": ""
+   },
+   {
+    "paragraph": 35,
+    "starts": "The parties are independent contractors, and no partnership, joint venture or ot",
+    "deleted": ".",
+    "inserted": ""
+   },
+   {
+    "paragraph": 47,
+    "starts": "Fax: ((555) 555-0100\tFax: ___________________________________________",
+    "deleted": "fax : ( ( 555 ) 555 - 0100 fax",
+    "inserted": "email email : ___"
+   }
+  ]
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 24,
+  "new": 14,
+  "scripted_copies": 10,
+  "new_outside_items": [
+   {
+    "author": "Halcyon Legal",
+    "text": "We are fine with email notice. These are conforming changes so that the notice-address wording and the signature block refer to email rather than fax. Please add Northgate’s notice email at signature; we will add ours.",
+    "reply_in_thread": false
+   },
+   {
+    "author": "Halcyon Legal",
+    "text": "Clean-up: this sentence duplicates, and conflicts with, the assignment clause at the end of Section 13, which governs. No change in substance is intended: assignment still requires consent except in a merger, acquisition, change of control or transfer to an affiliate.",
+    "reply_in_thread": false
+   }
+  ]
+ }
+}

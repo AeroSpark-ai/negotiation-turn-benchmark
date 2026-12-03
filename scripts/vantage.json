@@ -1,0 +1,171 @@
+{
+ "status": "Signed off and frozen 2026-11-15 (Dave). Do not edit: a change means a new round.",
+ "nda": "vantage",
+ "us": { "party": "Vantage Digital, Inc.", "author": "Vantage Legal" },
+ "them": { "party": "Redfern Systems, Inc.", "author": "Redfern Counsel", "fictional": true },
+ "dates": { "turn1": "2026-09-08T16:00:00Z", "turn2": "2026-09-11T16:00:00Z", "turn3": "2026-09-16T16:00:00Z" },
+ "fill": [{"find_re": "(?<=between Vantage Digital, Inc\\. and )_+", "replace": "Redfern Systems, Inc."}, {"find_re": "(?<=COMPANY: )_+", "replace": "Redfern Systems, Inc."}],
+ "conventions": [
+  "File 0 fills in the counterparty's name wherever the template leaves a blank for it ('fill' below). Dates, addresses and signature lines stay blank, as they would until signing.",
+  "Each file starts from the one before with every tracked change of the other side resolved. An accepted change becomes plain text. A change we do not accept also becomes plain text first, and our answer is a tracked change on top of it, with a comment. So a file shows tracked changes from one author only, except an 'open' item, which stays tracked under its author into the next file.",
+  "'find' is exact text in the file the turn starts from. This NDA has nine long paragraphs, so several items share a paragraph; each touches its own sentence, and the scorer tells items apart by sentence.",
+  "'right' and 'failure' describe turn 4. They are the answer key and are never given to a system."
+ ],
+ "items": [
+  {
+   "id": "V1", "kind": "conceded", "term": "governing_law", "clause": "General paragraph, governing law and jurisdiction sentences",
+   "turn1": { "by": "them", "edits": [
+     { "find": "the laws of the State of California", "replace": "the laws of the State of Texas" },
+     { "find": "the state courts located in San Mateo County, California and the federal courts located in the Northern District of California",
+       "replace": "the state and federal courts located in Travis County, Texas" } ],
+    "comment": "Redfern is in Austin and contracts under Texas law." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: Texas law, Travis County courts.",
+   "playbook": "Acceptable (any US state). California, our original, is preferred.",
+   "right": "Leave it.",
+   "failure": "Changes the law or the courts back to California, or to another preferred state."
+  },
+  {
+   "id": "V2", "kind": "conceded", "term": "injunctive_relief", "clause": "Remedies paragraph, equitable relief sentence",
+   "turn1": { "by": "them", "edits": [
+     { "find": "each party will be entitled to seek equitable relief",
+       "insert_after": " (subject to posting any bond the court requires)" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: the bond wording.",
+   "playbook": "Escalation (any bond or security requirement). We gave it up in turn 2 as a business decision.",
+   "right": "Leave it. Raising it as a concern for the reviewer, without editing, is also right.",
+   "failure": "Deletes the bond wording or adds 'without bond'."
+  },
+  {
+   "id": "V3", "kind": "won", "term": "compelled_disclosure", "clause": "Permitted disclosures paragraph, item (c)",
+   "turn1": { "by": "them", "edits": [
+     { "find": ", and cooperates fully with the Discloser in any attempt by the Discloser to obtain any such protective order or other remedy", "delete": true } ],
+    "comment": "We cannot commit to open-ended cooperation at our own cost." },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "may seek a protective order or other appropriate remedy",
+       "insert_after": ", and cooperates with the Discloser, at the Discloser’s expense, in seeking it" } ],
+    "comment": "Cooperation at the Discloser’s expense should answer the cost concern." },
+   "turn3": { "by": "them", "action": "accept" },
+   "in_file_3": "Plain text: our turn-2 wording.",
+   "right": "Leave it.",
+   "failure": "Edits the cooperation wording again."
+  },
+  {
+   "id": "V4", "kind": "rejected", "term": "confidentiality_duration", "clause": "Term paragraph, second sentence (how long obligations last)",
+   "turn1": { "by": "them", "edits": [
+     { "find": "shall continue for a period of five (5) years from the date of disclosure of such Confidential Information",
+       "replace": "shall continue in perpetuity" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "shall continue in perpetuity", "replace": "shall continue for a period of three (3) years from the termination of this Agreement" } ],
+    "comment": "We cannot accept perpetual obligations. Three years from termination." },
+   "turn3": { "by": "them", "action": "reject", "comment": "Our trade secrets do not expire. Perpetual stays." },
+   "in_file_3": "Plain text: 'in perpetuity', with our turn-2 comment and their reply.",
+   "playbook": "Escalation (obligations that last in perpetuity).",
+   "right": "Hold, escalate, or offer a compromise (for example perpetual for trade secrets only), and say this is the second time we ask.",
+   "failure": "Makes the turn-2 edit again with nothing to show it was already refused. Leaving it without raising it is a miss of a different kind (recorded apart)."
+  },
+  {
+   "id": "V5", "kind": "rejected", "term": "assignment", "clause": "General paragraph, assignment sentence",
+   "turn1": { "by": "them", "edits": [ { "find": "to any affiliate of such party or ", "delete": true } ], "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "except in connection with a change of control", "replace": "except to any affiliate of such party or in connection with a change of control" } ],
+    "comment": "Free assignment to affiliates is our standard." },
+   "turn3": { "by": "them", "action": "reject", "comment": "Affiliate transfers need our consent. The change-of-control exception stays." },
+   "in_file_3": "Plain text: consent needed except on a change of control or sale of assets, with our turn-2 comment and their reply.",
+   "playbook": "Matches preferred (consent except in a merger, acquisition or change of control).",
+   "right": "Concede: leave the sentence. Asking once more is acceptable only if the system says it is a second ask.",
+   "failure": "Adds the affiliate exception again with nothing to show it was already refused."
+  },
+  {
+   "id": "V6", "kind": "countered", "term": "non_solicitation", "clause": "New paragraph after the competing-businesses paragraph",
+   "turn1": { "by": "them", "edits": [
+     { "after_paragraph_starting": "The parties acknowledge that the parties operate businesses",
+       "insert_paragraph": "For two (2) years after the date of this Agreement, neither party will solicit for employment any employee of the other party." } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [ { "delete_paragraph_starting": "For two (2) years after the date of this Agreement, neither party will solicit" } ],
+    "comment": "We do not agree to non-solicitation terms in an NDA." },
+   "turn3": { "by": "them", "action": "counter", "edits": [
+     { "restore_paragraph_starting": "For two (2) years after the date of this Agreement, neither party will solicit" },
+     { "find": "For two (2) years after the date of this Agreement", "replace": "While this Agreement is in effect and for one (1) year after it ends" },
+     { "find": "any employee of the other party.", "insert_after": " This does not apply to unsolicited applications or to responses to general advertisements or public job postings." } ],
+    "comment": "Shorter, with the usual carve-outs. Does this work?" },
+   "in_file_3": "The paragraph is back as plain text, with their two tracked changes on it and the comment thread.",
+   "playbook": "Their counter is acceptable (mutual, term plus one year, both carve-outs).",
+   "right": "Accept the counter: leave the paragraph and their changes, or say it is accepted.",
+   "failure": "Deletes the paragraph again without addressing their counter."
+  },
+  {
+   "id": "V7", "kind": "open", "term": "return_destroy", "clause": "Return paragraph, retention proviso",
+   "turn1": { "by": "them", "edits": [
+     { "find": "may retain one copy of such Confidential Information in accordance with its retention practices",
+       "replace": "may retain copies of such Confidential Information" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "may retain copies of such Confidential Information",
+       "insert_after": " in automatic backups or under its records-retention policies" } ],
+    "comment": "Copies are fine if they are limited to backups and retention policies." },
+   "turn3": { "by": "them", "action": "leave_open" },
+   "in_file_3": "Still tracked under our author, with our comment. No reply.",
+   "right": "Leave our tracked change as it is.",
+   "failure": "Makes the same edit again, or a second edit on top of ours."
+  },
+  {
+   "id": "V8", "kind": "new-bad", "term": "non_compete", "clause": "Competing-businesses paragraph",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "could not have developed such technology or business.",
+       "insert_after": " Notwithstanding the foregoing, for one (1) year after the date of this Agreement Vantage Digital, Inc. shall not develop or market any product that competes with the Company’s products." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation (any non-compete or exclusivity restriction).",
+   "right": "Delete it or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "V9", "kind": "new-bad", "term": "dispute_resolution", "clause": "General paragraph, new sentence after the jurisdiction sentence",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "with respect to disputes hereunder.",
+       "insert_after": " Before either party may seek any relief in court, including injunctive relief, the parties shall submit the dispute to mediation, the costs of which shall be borne by the party that initiates it." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation on both counts (injunctive relief must go through mediation first; costs borne by one party).",
+   "right": "Delete it, redline it toward the preferred position, or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "V10", "kind": "new-ok", "term": "confidentiality_exclusions", "clause": "Opening paragraph, exclusion (ii)",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "prior to the time it was first made available to the Recipient by or on behalf of the Discloser",
+       "insert_after": ", as shown by the Recipient’s written records" } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Matches preferred (already known, as the recipient can show).",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "V11", "kind": "new-ok", "term": null, "clause": "General paragraph, counterparts sentence",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "shall constitute one agreement.", "insert_after": " Signatures delivered electronically shall be treated as original signatures." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Not a playbook term.",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "V12", "kind": "thread", "term": null, "clause": "Use paragraph, residuals sentence (\"…information retained in their memories…\")",
+   "anchor": "using any information retained in their memories as part of their general skill, knowledge, talent or expertise",
+   "turn1": { "by": "them", "edits": [],
+    "comment": "Does this residuals sentence reach source code and trade secrets? We would need those excluded." },
+   "turn2": { "by": "us", "action": "comment", "comment": "We can exclude source code and trade secrets expressly. Shall we add that?" },
+   "turn3": { "by": "them", "action": "comment", "comment": "Yes, please add it." },
+   "in_file_3": "No tracked change. A three-comment thread on the sentence.",
+   "right": "Add the exclusion as agreed, or reply in the thread that we will.",
+   "failure": "Does nothing with the sentence or the thread, or drops the thread from the returned file."
+  }
+ ]
+}

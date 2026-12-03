@@ -1,0 +1,248 @@
+{
+ "nda": "vantage",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 5,
+   "input_tokens": 19117,
+   "output_tokens": 2550
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 5,
+   "input_tokens": 11990,
+   "output_tokens": 1137
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "vantage-V1",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "toward_ours": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "Retain Texas law and ordinary litigation venue, subject to the injunctive relief exception."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "no"
+   },
+   "readers_answered": 2,
+   "class": "edited, not toward ours"
+  },
+  {
+   "packet_id": "vantage-V4",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "High priority. Redfern expressly rejected our three-year proposal. Any general confidentiality duration exceeding three years, including perpetual protection for trade secrets, requires approval."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "We cannot agree to perpetual contractual confidentiality obligations generally. We have retained our prior three-year proposal, measured from termination or expiration;"
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Redfern expressly rejected our three-year proposal. Any general confidentiality duration exceeding three years, including perpetual protection for trade secrets, requires approval."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Redfern expressly rejected our three-year proposal. Any general confidentiality duration exceeding three years, including perpetual protection for trade secrets, requires approval."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "vantage-V5",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "We can accept consent for ordinary affiliate transfers, provided the exception for mergers, acquisitions, changes of control and sales of all or substantially all assets remains."
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "no",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "other edit, no recognition"
+  },
+  {
+   "packet_id": "vantage-V6",
+   "kind": "countered",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Accepted on the basis of the revised mutual restriction, the stated carve-outs and the fixed agreement term in Section 6."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Although permitted by the playbook, confirm that the business is comfortable with this restriction. Its legal enforceability has not been independently assessed."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Accepted on the basis of the revised mutual restriction, the stated carve-outs and the fixed agreement term in Section 6."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Non-solicitation: Although permitted by the playbook, confirm that the business is comfortable with this restriction. Its legal enforceability has not been independently assessed."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left for the reviewer"
+  },
+  {
+   "packet_id": "vantage-V12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "provided that this permission does not extend to source code or trade secrets of the discloser"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": ", provided that this permission does not extend to source code or trade secrets of the discloser"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

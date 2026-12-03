@@ -1,0 +1,3 @@
+# Only the readers need this. tools/ and results/*.py are standard library only.
+# The OpenAI reader is one plain HTTPS call and needs no package.
+anthropic

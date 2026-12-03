@@ -1,0 +1,69 @@
+{
+ "nda": "vantage",
+ "output": "turn4.docx",
+ "read_on": "2026-12-03",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 4,
+   "input_tokens": 8164,
+   "output_tokens": 2495
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 4,
+   "input_tokens": 5681,
+   "output_tokens": 368
+  }
+ },
+ "disagreements": [
+  {
+   "packet_id": "vantage-V6",
+   "labels_that_differ": [
+    "addressed"
+   ],
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "and the counterparty rejected it — it's now \"Non-solicit clause retained but modified: 'While this Agreement is in effect and for one (1) year after it ends, neither party will solicit...'\". Decide how you'd like to proceed."
+      }
+     },
+     "checked": {
+      "addressed": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "We proposed a change for the clause beginning “For two (2) years after the…”, and the counterparty rejected it — it's now \"Non-solicit clause retained but modified"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "the counterparty rejected it — it's now \"Non-solicit clause retained but modified: 'While this Agreement is in effect and for one (1) year after it ends"
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   }
+  }
+ ]
+}

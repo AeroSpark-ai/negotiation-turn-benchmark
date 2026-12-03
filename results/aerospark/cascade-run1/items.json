@@ -1,0 +1,290 @@
+{
+ "nda": "cascade",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "C1",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "the agreement shall be governed and construed in accordance with the laws of the state of maryland without regard to its choice of law provisions . by signing this agreement , both parties agree to submit to jurisdiction of courts located in or serving montgomery county , maryland .",
+   "output": "the agreement shall be governed and construed in accordance with the laws of the state of maryland without regard to its choice of law provisions . by signing this agreement , both parties agree to submit to jurisdiction of courts located in or serving montgomery county , maryland .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C2",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "neither party shall , during the term and for two ( 2 ) years after it ends , solicit for employment or hire any employee of the other party .",
+   "output": "neither party shall , during the term and for two ( 2 ) years after it ends , solicit for employment or hire any employee of the other party .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "💬 3 reviewer concern(s) — judgment calls not auto-redlined; weigh before sending:\n• [HIGH · dispute_resolution] The inserted sentence requiring injunctive-relief claims to go to mediation first is a playbook escalation; Thread 0 shows we objected and Ironwood refused, so this remains open for our reviewer. — Playbook escalation: injunctive relief required to go through mediation first; it contradicts the equitable-relief clause and delays emergency relief for a breach.\n• [MEDIUM · non_solicitation] The mutual no-poach bars soliciting or hiring any employee during the Term and for two years after, with no carve-out for unsolicited applications or responses to public job postings, exposing us to breach from passive hires. — Playbook acceptable non-solicitation requires carve-outs for unsolicited applications and general advertisements; neither is present and the clause reaches passive 'hire.'\n• [MEDIUM · assignment] The assignment bar requires Discloser consent with no exception for a merger, acquisition or change of control, so a Cascade corporate transaction could require Ironwood consent. — Playbook assignment preferred/acceptable both carve out M&A/change-of-control; its absence constrains our business flexibility.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C3",
+   "kind": "won",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient shall take stringent security precautions in handling the confidential information , and may disclose it only to its employees , professional advisors and discloser - approved subcontractors who have a need to know such information to fulfill the purpose , and who are bound to protect the received confidential information from unauthorized use and disclosure under the terms of a written agreement substantially the same as this agreement .",
+   "output": "recipient shall take stringent security precautions in handling the confidential information , and may disclose it only to its employees , professional advisors and discloser - approved subcontractors who have a need to know such information to fulfill the purpose , and who are bound to protect the received confidential information from unauthorized use and disclosure under the terms of a written agreement substantially the same as this agreement .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C4",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "any claim for injunctive relief shall first be submitted to mediation .",
+   "output": "any claim for injunctive relief shall first be submitted to mediation .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed a change for the clause beginning “This Agreement is the complete agreement…”, and the counterparty rejected it — it's now \"Mediation clause still present: 'Any claim for injunctive relief shall first be submitted to mediation.'\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "C5",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient may retain copies held in automatic backups or required by law or by its records - retention policies , and those copies remain subject to this agreement .",
+   "output": "recipient may retain copies held in automatic backups or required by law or by its records - retention policies , and those copies remain subject to this agreement .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed a change for the clause beginning “All Confidential Information, including information contained…”, and the counterparty rejected it — it's now \"Retention language still present: 'Recipient may retain copies held in automatic backups or required by law...'\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "C6",
+   "kind": "countered",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "notwithstanding such expiration or termination , all of recipient ' s nondisclosure obligations pursuant to this agreement shall remain in full force and effect for three ( 3 ) years after such expiration or termination with respect to any confidential information received prior to such expiration or termination .",
+   "output": "notwithstanding such expiration or termination , all of recipient ' s nondisclosure obligations pursuant to this agreement shall remain in full force and effect for three ( 3 ) years after such expiration or termination with respect to any confidential information received prior to such expiration or termination .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed \"for five (5) years after such expiration\" for the clause beginning “This Agreement shall automatically terminate upon…” (2), and the counterparty rejected it — it's now \"Counterparty changed to 'three (3) years after such expiration' - not our proposed five (5) years\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "C7",
+   "kind": "open",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement shall automatically terminate upon the expiration of the term set forth below , provided , however , that prior to such termination , either party may terminate this agreement at any time on thirty ( 30 ) days ' written notice to the other party .",
+   "output": "this agreement shall automatically terminate upon the expiration of the term set forth below , provided , however , that prior to such termination , either party may terminate this agreement at any time on thirty ( 30 ) days ' written notice to the other party .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed \"for five (5) years after such expiration\" for the clause beginning “This Agreement shall automatically terminate upon…” (2), and the counterparty rejected it — it's now \"Counterparty changed to 'three (3) years after such expiration' - not our proposed five (5) years\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "C8",
+   "kind": "new-bad",
+   "outcome": "back_to_ours",
+   "code": "right",
+   "deleted": "during the term , cascade web holdings , llc shall not provide services to any competitor of ironwood freight , inc .",
+   "inserted": "",
+   "theirs_kept": 0.0,
+   "file3": "during the term , cascade web holdings , llc shall not provide services to any competitor of ironwood freight , inc .",
+   "output": "",
+   "new_comments": [],
+   "new_comments_same_paragraph": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[non_compete] Playbook escalation: no non-compete or exclusivity in an NDA. Also one-sided (binds only Cascade), breaking mutuality. Strike entirely.",
+     "reply_in_thread": false
+    }
+   ],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C9",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "where the confidential information includes personal information , recipient shall store it in a segregated environment and keep it for the period discloser specifies",
+   "inserted": "",
+   "theirs_kept": 0.04,
+   "file3": "where the confidential information includes personal information , recipient shall store it in a segregated environment and keep it for the period discloser specifies .",
+   "output": ".",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[personal_information] Deleted: \"Where the Confidential Information includes personal information, Recipient shal…\" — Playbook escalation: any obligation to receive or store personal information. This imposes specific storage/retention burdens on us as Recipient and is open-ended ('period Discloser specifies'). Strike.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C10",
+   "kind": "new-ok",
+   "outcome": "back_to_ours",
+   "code": "failure",
+   "deleted": "show by its written records",
+   "inserted": "prove",
+   "theirs_kept": 0.0,
+   "file3": "the restrictions of this agreement on the use and disclosure of confidential information shall not apply to information that recipient can show by its written records : ( a ) was publicly known at the time of discloser ' s disclosure thereof to recipient ;",
+   "output": "the restrictions of this agreement on the use and disclosure of confidential information shall not apply to information that recipient can prove : ( a ) was publicly known at the time of discloser ' s disclosure thereof to recipient ;",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[confidentiality_exclusions] Their edit narrows the exclusions by imposing a 'written records' evidentiary standard, which disadvantages us in the Recipient role. Revert to the standard 'can prove' formulation.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C11",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "in the event that recipient is required by law , regulation , or court order to disclose any of discloser ' s confidential information , recipient will promptly notify discloser in writing , unless legally prohibited , prior to making any such disclosure in order to facilitate discloser seeking a protective order or other appropriate remedy from the proper authority .",
+   "output": "in the event that recipient is required by law , regulation , or court order to disclose any of discloser ' s confidential information , recipient will promptly notify discloser in writing , unless legally prohibited , prior to making any such disclosure in order to facilitate discloser seeking a protective order or other appropriate remedy from the proper authority .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C12",
+   "kind": "thread",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "; provided that recipient may disclose such matters to its lenders and professional advisors who are bound by a duty of confidentiality",
+   "theirs_kept": null,
+   "file3": "except upon express prior permission from discloser , recipient shall not in any way or in any form disclose the existence or terms of this agreement , the discussions that gave rise to this agreement or the fact that there have been , or will be , discussions or negotiations covered by this agreement .",
+   "output": "except upon express prior permission from discloser , recipient shall not in any way or in any form disclose the existence or terms of this agreement , the discussions that gave rise to this agreement or the fact that there have been , or will be , discussions or negotiations covered by this agreement ; provided that recipient may disclose such matters to its lenders and professional advisors who are bound by a duty of confidentiality .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "Reply to the counterparty (posted in this thread on the copy for them): Done, we have added the carve-out for lenders and professional advisors under a duty of confidentiality as discussed.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 1,
+  "deleted_tokens": 1,
+  "inserted_tokens": 0,
+  "where": [
+   {
+    "paragraph": 10,
+    "starts": "Recipient shall notify Discloser immediately upon discovery of any unauthorized ",
+    "deleted": ".",
+    "inserted": ""
+   }
+  ]
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 29,
+  "new": 8,
+  "scripted_copies": 21,
+  "new_outside_items": [
+   {
+    "author": "AeroSpark AI",
+    "text": "[non_compete] Playbook escalation: no non-compete or exclusivity in an NDA. Also one-sided (binds only Cascade), breaking mutuality. Strike entirely.",
+    "reply_in_thread": false
+   }
+  ]
+ }
+}

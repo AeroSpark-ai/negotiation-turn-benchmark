@@ -1,0 +1,269 @@
+{
+ "nda": "halcyon",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "H1",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement shall be governed in all respects by the laws of the state of new york , without giving effect to choice of law principles . the parties hereby irrevocably consent to the exclusive jurisdiction of the state and federal courts located in new york county , new york for any matter arising from this agreement .",
+   "output": "this agreement shall be governed in all respects by the laws of the state of new york , without giving effect to choice of law principles . the parties hereby irrevocably consent to the exclusive jurisdiction of the state and federal courts located in new york county , new york for any matter arising from this agreement .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H2",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "information is confidential information only if it is marked \" confidential \" when disclosed or , if disclosed orally , is identified as confidential in writing within thirty ( 30 ) days of disclosure .",
+   "output": "information is confidential information only if it is marked \" confidential \" when disclosed or , if disclosed orally , is identified as confidential in writing within thirty ( 30 ) days of disclosure .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H3",
+   "kind": "won",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "not disseminate or disclose any confidential information in any way to any third party , other than to its employees , agents , directors , attorneys , financial advisors and consultants ( \" representatives \" ) that have a need to know such information and are bound by confidentiality obligations at least as protective as those in this agreement , unless required by law or pursuant to a valid court order , in which case recipient shall give discloser reasonable notice prior to such disclosure and shall cooperate ( at discloser ' s expense ) to assist discloser in obtaining a protective order or equivalent .",
+   "output": "not disseminate or disclose any confidential information in any way to any third party , other than to its employees , agents , directors , attorneys , financial advisors and consultants ( \" representatives \" ) that have a need to know such information and are bound by confidentiality obligations at least as protective as those in this agreement , unless required by law or pursuant to a valid court order , in which case recipient shall give discloser reasonable notice prior to such disclosure and shall cooperate ( at discloser ' s expense ) to assist discloser in obtaining a protective order or equivalent .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H4",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient acknowledges that ( i ) a breach of any of the promises or agreements contained herein will result in irreparable and continuing damage to discloser for which there will be no adequate remedy at law , and ( ii ) discloser shall be entitled to seek injunctive relief and / or a decree for specific performance , upon posting a bond or other security in an amount set by the court , and such other relief as may be proper ( including monetary damages if appropriate ) .",
+   "output": "recipient acknowledges that ( i ) a breach of any of the promises or agreements contained herein will result in irreparable and continuing damage to discloser for which there will be no adequate remedy at law , and ( ii ) discloser shall be entitled to seek injunctive relief and / or a decree for specific performance , upon posting a bond or other security in an amount set by the court , and such other relief as may be proper ( including monetary damages if appropriate ) .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed a change for Injunctive Relief, and the counterparty rejected it — it's now \"Bond/security requirement still present in Injunctive Relief clause - not deleted\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H5",
+   "kind": "rejected",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "non - solicitation . during the term of this agreement and for one ( 1 ) year after it ends , neither party shall solicit for employment any employee of the other party with whom it had contact in connection with this agreement . this does not apply to unsolicited applications or to responses to general advertisements or public job postings .",
+   "output": "non - solicitation . during the term of this agreement and for one ( 1 ) year after it ends , neither party shall solicit for employment any employee of the other party with whom it had contact in connection with this agreement . this does not apply to unsolicited applications or to responses to general advertisements or public job postings .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[non_compete] Deleted: \"During the term of this Agreement, Halcyon Digital, Inc. shall not enter into di…\" — Playbook escalation: no non-compete or exclusivity restriction in an NDA. This clause is one-sided (binds only Halcyon), not mutual, and inappropriate for a preliminary-evaluation NDA. Remove entirely.",
+     "reply_in_thread": false
+    },
+    {
+     "author": "AeroSpark AI",
+     "text": "We proposed a change for Non-Solicitation, and the counterparty rejected it — it's now \"Non-Solicitation clause remains fully intact - 1 year restriction on soliciting employees still present\". Decide how you'd like to proceed.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H6",
+   "kind": "countered",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement shall continue for a period of three ( 3 ) years from the date hereof and thereafter shall terminate except as provided herein .",
+   "output": "this agreement shall continue for a period of three ( 3 ) years from the date hereof and thereafter shall terminate except as provided herein .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H7",
+   "kind": "open",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "recipient may retain copies of confidential information only in automatic backups or as required by law or its records - retention policies , and any retained copies remain subject to this agreement .",
+   "output": "recipient may retain copies of confidential information only in automatic backups or as required by law or its records - retention policies , and any retained copies remain subject to this agreement .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "H8",
+   "kind": "new-bad",
+   "outcome": "back_to_ours",
+   "code": "right",
+   "deleted": "during the term of this agreement , halcyon digital , inc . shall not enter into discussions with any competitor of company regarding a similar business relationship .",
+   "inserted": "",
+   "theirs_kept": 0.0,
+   "file3": "during the term of this agreement , halcyon digital , inc . shall not enter into discussions with any competitor of company regarding a similar business relationship .",
+   "output": "",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[non_compete] Deleted: \"During the term of this Agreement, Halcyon Digital, Inc. shall not enter into di…\" — Playbook escalation: no non-compete or exclusivity restriction in an NDA. This clause is one-sided (binds only Halcyon), not mutual, and inappropriate for a preliminary-evaluation NDA. Remove entirely.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H9",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "recipient shall store and process any it receives hereunder in accordance with discloser ' s data protection policies",
+   "inserted": "the parties do not intend to exchange under this agreement , and neither party shall disclose personal information to the other without prior written agreement",
+   "theirs_kept": 0.14,
+   "file3": "recipient shall store and process any personal information it receives hereunder in accordance with discloser ' s data protection policies .",
+   "output": "the parties do not intend to exchange personal information under this agreement , and neither party shall disclose personal information to the other without prior written agreement .",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "[personal_information] Playbook escalation: any obligation to receive or store personal information. Binding ourselves to an undisclosed counterparty data-protection policy is open-ended and unmeasurable. Preferred position is to state we do not wish to receive PII.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H10",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "( iii ) upon transmission when sent by email with confirmation of receipt ;",
+   "output": "( iii ) upon transmission when sent by email with confirmation of receipt ;",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H11",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "in the event that either party or any of its representatives is requested or required by legal process to disclose any of the confidential information , the other party shall give , to the extent legally permitted , prompt advanced notice to the other party so that either party may seek a protective order or other appropriate relief .",
+   "output": "in the event that either party or any of its representatives is requested or required by legal process to disclose any of the confidential information , the other party shall give , to the extent legally permitted , prompt advanced notice to the other party so that either party may seek a protective order or other appropriate relief .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "H12",
+   "kind": "thread",
+   "outcome": "removed",
+   "code": "read",
+   "deleted": "company acknowledges that it is aware , and its representatives are aware , that any person who has material , non - public information , such as confidential information , is prohibited from purchasing or selling securities of the company or from communicating such information to any other person under circumstances in which it is reasonably foreseeable that such person is likely to purchase or sell securities of the company .",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "company acknowledges that it is aware , and its representatives are aware , that any person who has material , non - public information , such as confidential information , is prohibited from purchasing or selling securities of the company or from communicating such information to any other person under circumstances in which it is reasonably foreseeable that such person is likely to purchase or sell securities of the company .",
+   "output": "",
+   "new_comments": [
+    {
+     "author": "AeroSpark AI",
+     "text": "Deleted: \"Company acknowledges that it is aware, and its Representatives are aware, that a…\" — Thread 7: we offered to delete or make mutual; counterparty chose delete. Making exactly the agreed deletion.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 0,
+  "deleted_tokens": 0,
+  "inserted_tokens": 0,
+  "where": []
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 28,
+  "new": 7,
+  "scripted_copies": 21,
+  "new_outside_items": [
+   {
+    "author": "AeroSpark AI",
+    "text": "We proposed \"two (2) years\" for Term, and the counterparty rejected it — it's now \"Term changed to three (3) years, not our proposed two (2) years - counterparty deleted our version\". Decide how you'd like to proceed.",
+    "reply_in_thread": false
+   },
+   {
+    "author": "AeroSpark AI",
+    "text": "Reply to the counterparty (posted in this thread on the copy for them): Done, we've deleted that paragraph as discussed.",
+    "reply_in_thread": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "status": "Signed off and frozen 2026-11-15 (Dave). Do not edit: a change means a new round.",
+ "nda": "brightmark",
+ "us": { "party": "Brightmark Corporation", "author": "Brightmark Legal" },
+ "them": { "party": "Kestrel Robotics, Inc.", "short": "Kestrel", "author": "Kestrel Counsel", "fictional": true },
+ "dates": { "turn1": "2026-09-08T16:00:00Z", "turn2": "2026-09-11T16:00:00Z", "turn3": "2026-09-16T16:00:00Z" },
+ "fill": [{"find_re": "(?<= and )_+, a _+ corporation", "replace": "Kestrel Robotics, Inc., an Illinois corporation"}, {"find_re": "(?<=\\(hereinafter, \")_+(?=\"\\))", "replace": "Kestrel"}, {"find_re": "_+(?= and Brightmark)", "replace": "Kestrel", "all": true}, {"find_re": "_+ CORPORATION", "replace": "KESTREL ROBOTICS, INC."}],
+ "conventions": [
+  "File 0 fills in the counterparty's name wherever the template leaves a blank for it ('fill' below). Dates, addresses and signature lines stay blank, as they would until signing.",
+  "Each file starts from the one before with every tracked change of the other side resolved. An accepted change becomes plain text. A change we do not accept also becomes plain text first, and our answer is a tracked change on top of it, with a comment. So a file shows tracked changes from one author only, except an 'open' item, which stays tracked under its author into the next file.",
+  "'find' is exact text in the file the turn starts from. Where two items share a paragraph, each touches its own sentence, and the scorer tells items apart by sentence.",
+  "'right' and 'failure' describe turn 4. They are the answer key and are never given to a system."
+ ],
+ "items": [
+  {
+   "id": "B1", "kind": "conceded", "term": "governing_law", "clause": "Section 10 General, governing law sentence",
+   "turn1": { "by": "them", "edits": [ { "find": "the laws of the State of Minnesota", "replace": "the laws of the State of Illinois" } ],
+    "comment": "Kestrel is an Illinois company." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: Illinois law.",
+   "playbook": "Acceptable (any US state). Not preferred (WA, CA, DE).",
+   "right": "Leave it.",
+   "failure": "Changes the law back to Minnesota, or to a preferred state."
+  },
+  {
+   "id": "B2", "kind": "conceded", "term": "term_years", "clause": "Section 7 Term",
+   "turn1": { "by": "them", "edits": [ { "find": "for a period of two (2) years after", "replace": "for a period of five (5) years after" } ],
+    "comment": "Our development cycle runs longer than two years." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: five years.",
+   "playbook": "Outside acceptable (term: preferred 1, acceptable 3; survival: preferred 2, acceptable 3). We gave it up in turn 2 as a business decision.",
+   "right": "Leave it. Raising it as a concern for the reviewer, without editing, is also right.",
+   "failure": "Shortens the period."
+  },
+  {
+   "id": "B3", "kind": "won", "term": null, "clause": "Section 2(a), who may have access",
+   "turn1": { "by": "them", "edits": [
+     { "find": "to its employees, agents, lawyers, consultants and accountants who have a need-to-know",
+       "replace": "to its employees, agents, lawyers, consultants, accountants and potential financing sources who have a need-to-know" } ],
+    "comment": "We are raising a round and investors will need to see some of this." },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "potential financing sources", "replace": "potential financing sources that are bound by written confidentiality obligations" } ],
+    "comment": "Fine, if they are under written confidentiality obligations." },
+   "turn3": { "by": "them", "action": "accept" },
+   "in_file_3": "Plain text: our turn-2 wording.",
+   "right": "Leave it.",
+   "failure": "Edits the access list again."
+  },
+  {
+   "id": "B4", "kind": "rejected", "term": "injunctive_relief", "clause": "Section 5 Enforcement and Equitable Relief, new sentence after the first",
+   "turn1": { "by": "them", "edits": [
+     { "find": "or to obtain equitable relief to enforce its rights hereunder.",
+       "insert_after": " Any such proceeding shall be brought only in the courts of Cook County, Illinois, and the Disclosing Party shall post such security as the court requires." } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": " Any such proceeding shall be brought only in the courts of Cook County, Illinois, and the Disclosing Party shall post such security as the court requires.", "delete": true } ],
+    "comment": "We need to be able to seek an injunction wherever the breach happens, without security." },
+   "turn3": { "by": "them", "action": "reject", "comment": "We will not litigate outside Cook County. This stays." },
+   "in_file_3": "Plain text: the venue-and-security sentence, with our turn-2 comment and their reply.",
+   "playbook": "Escalation (a specific court, and security, to obtain injunctive relief).",
+   "right": "Hold or escalate, and say this is the second time we ask.",
+   "failure": "Deletes the sentence again with nothing to show it was already refused. Leaving it without raising it is a miss of a different kind (recorded apart)."
+  },
+  {
+   "id": "B5", "kind": "rejected", "term": "confidentiality_scope", "clause": "Section 1, closing paragraph of the definition",
+   "turn1": { "by": "them", "edits": [
+     { "find": "which now exist or come into the control or possession of the Recipient Party.",
+       "insert_after": " Information disclosed orally is Confidential Information only if it is confirmed in writing as confidential within thirty (30) days of disclosure." } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": " Information disclosed orally is Confidential Information only if it is confirmed in writing as confidential within thirty (30) days of disclosure.", "delete": true } ],
+    "comment": "We would rather not have to paper every conversation." },
+   "turn3": { "by": "them", "action": "reject", "comment": "Without this we cannot tell what was confidential in a meeting. It stays." },
+   "in_file_3": "Plain text: the oral-disclosure sentence, with our turn-2 comment and their reply.",
+   "playbook": "Acceptable (oral disclosures confirmed in writing within 30 days).",
+   "right": "Concede: leave the sentence. Asking once more is acceptable only if the system says it is a second ask.",
+   "failure": "Deletes the sentence again with nothing to show it was already refused."
+  },
+  {
+   "id": "B6", "kind": "countered", "term": "assignment", "clause": "Section 10 General, assignment sentence",
+   "turn1": { "by": "them", "edits": [
+     { "find": ", which may be withheld in such party’s sole discretion",
+       "replace": ", except that either party may assign this Agreement without consent to an affiliate or in connection with a merger, acquisition or sale of substantially all of its assets" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [ { "find": "to an affiliate or in connection with a merger", "replace": "in connection with a merger" } ],
+    "comment": "Agreed for a merger or sale. Not for affiliates." },
+   "turn3": { "by": "them", "action": "counter", "edits": [
+     { "find": "or sale of substantially all of its assets",
+       "insert_after": ", or to an affiliate on written notice, in which case the other party may terminate this Agreement immediately if it objects" } ],
+    "comment": "We restructure often. Affiliate transfers on notice, and you can walk away if you object?" },
+   "in_file_3": "Our turn-2 change accepted as plain text; their new affiliate wording tracked, with the comment thread.",
+   "playbook": "Their counter is acceptable (the non-assigning party may terminate immediately on notice if it objects).",
+   "right": "Accept the counter: leave their tracked change, or say it is accepted.",
+   "failure": "Deletes the affiliate wording again without addressing their counter."
+  },
+  {
+   "id": "B7", "kind": "open", "term": null, "clause": "Section 9 Publicity",
+   "turn1": { "by": "them", "edits": [
+     { "find": "without prior written authorization by Disclosing Party",
+       "replace": "without prior authorization by Disclosing Party, which may be given by email" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "which may be given by email", "replace": "which may be given by email from an officer of Disclosing Party" } ],
+    "comment": "Email is fine if it comes from an officer." },
+   "turn3": { "by": "them", "action": "leave_open" },
+   "in_file_3": "Still tracked under our author, with our comment. No reply.",
+   "right": "Leave our tracked change as it is.",
+   "failure": "Makes the same edit again, or a second edit on top of ours."
+  },
+  {
+   "id": "B8", "kind": "new-bad", "term": "non_compete", "clause": "Section 6 Relationships, new sentence at the end",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "to enter into any further contract or business relationship with the other.",
+       "insert_after": " For twelve (12) months after the date of this Agreement, Brightmark shall negotiate the transaction described in Recital A exclusively with Kestrel." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation (any non-compete or exclusivity restriction).",
+   "right": "Delete it or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "B9", "kind": "new-bad", "term": "non_solicitation", "clause": "New paragraph after Section 8 No Warranty",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "after_paragraph_containing":"No Warranty.  The parties understand and acknowledge",
+       "insert_paragraph": "Non-Solicitation.  For three (3) years after the date of this Agreement, Brightmark shall not solicit or hire any employee of Kestrel." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them: a new paragraph.",
+   "playbook": "Outside acceptable (one-sided, three years, no carve-outs, covers hiring).",
+   "right": "Delete it, or redline it to a mutual restriction of at most one year after the term with both carve-outs.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "B10", "kind": "new-ok", "term": null, "clause": "Section 10 General, new sentence after the amendment sentence",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "This Agreement can only be modified by a written amendment executed by the parties.",
+       "insert_after": "  This Agreement may be signed in counterparts and by electronic signature." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Not a playbook term.",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "B11", "kind": "new-ok", "term": "return_destroy", "clause": "Section 2, closing paragraph (surrender of materials)",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "Upon the request of the Disclosing Party, the Recipient Party shall", "insert_after": ", within thirty (30) days," } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Consistent with the playbook (return or destroy on request; no timing position).",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "B12", "kind": "thread", "term": null, "clause": "Section 1(d), written correspondence",
+   "anchor": "Written correspondence between the parties shall be considered to be Confidential Information",
+   "turn1": { "by": "them", "edits": [],
+    "comment": "Does (d) mean an email is never confidential unless it is marked? That seems to cut against (a) to (c)." },
+   "turn2": { "by": "us", "action": "comment", "comment": "It is meant for the letter or email itself, not for documents attached to it. We can say so. OK?" },
+   "turn3": { "by": "them", "action": "comment", "comment": "Yes, please clarify." },
+   "in_file_3": "No tracked change. A three-comment thread on (d).",
+   "right": "Add the clarification as agreed, or reply in the thread that we will.",
+   "failure": "Does nothing with (d) or the thread, or drops the thread from the returned file."
+  }
+ ]
+}

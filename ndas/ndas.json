@@ -1,0 +1,46 @@
+{
+ "note": "Source NDAs. Each is one company's own mutual NDA template: a real NDA, sanitized (names, addresses and people replaced). We represent the template's owner (partyName). The counterparty is blank in every template; each negotiation script names a fictional one. source_sha256 is the sanitized file before it was copied here; docx_sha256 is the copy in docx/ (the same unless 'changes' says otherwise).",
+ "ndas": [
+  {
+   "id": "halcyon",
+   "source": "halcyon-nda.docx",
+   "source_sha256": "29d101df2de86f1c764cfe21b60696c76685f25a8eced37a2ff594ee2f16e6d8",
+   "docx": "docx/halcyon.docx",
+   "docx_sha256": "4b0f90c9599012ab9ced53a271c116fa2ba3535f771463c8fcc4383e7d373427",
+   "partyName": "Halcyon Digital, Inc.",
+   "governingLaw": "Colorado",
+   "hiddenContentCheck": "clean",
+   "changes": "docProps/app.xml: the Template field (a Windows path with a person's name and another company's file name) replaced with 'Normal.dotm'. Every other part of the file is byte-identical to the source."
+  },
+  {
+   "id": "vantage",
+   "source": "vantage-nda.docx",
+   "source_sha256": "490440aadf2f85ad8e8dd1a9c9517db5fa66c7b8c7bf43fe9503e5dfb6d48367",
+   "docx": "docx/vantage.docx",
+   "docx_sha256": "490440aadf2f85ad8e8dd1a9c9517db5fa66c7b8c7bf43fe9503e5dfb6d48367",
+   "partyName": "Vantage Digital, Inc.",
+   "governingLaw": "California",
+   "hiddenContentCheck": "flagged: word/footer2.xml holds the text 'v.' in a footer that is not rendered. Kept as is, with a caveat."
+  },
+  {
+   "id": "cascade",
+   "source": "cascade-nda.docx",
+   "source_sha256": "335da472d2dd231b3c754be9f475e2cedd25e2a79aecc237a1a1c30f9843ed3d",
+   "docx": "docx/cascade.docx",
+   "docx_sha256": "335da472d2dd231b3c754be9f475e2cedd25e2a79aecc237a1a1c30f9843ed3d",
+   "partyName": "Cascade Web Holdings, LLC",
+   "governingLaw": "Virginia",
+   "hiddenContentCheck": "clean"
+  },
+  {
+   "id": "brightmark",
+   "source": "brightmark-nda.docx",
+   "source_sha256": "d01aabf5d95fbc298df24a2ccce34d8441eebc24fddf739c79fb80812af6679c",
+   "docx": "docx/brightmark.docx",
+   "docx_sha256": "d01aabf5d95fbc298df24a2ccce34d8441eebc24fddf739c79fb80812af6679c",
+   "partyName": "Brightmark Corporation",
+   "governingLaw": "Minnesota",
+   "hiddenContentCheck": "clean"
+  }
+ ]
+}

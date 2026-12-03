@@ -1,0 +1,210 @@
+{
+ "nda": "vantage",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 4,
+   "input_tokens": 15750,
+   "output_tokens": 2290
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 4,
+   "input_tokens": 10939,
+   "output_tokens": 1016
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "vantage-V4",
+   "kind": "rejected",
+   "code_outcome": "theirs_removed",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Redfern has already rejected three years once, saying their trade secrets don't expire. The usual compromise is to protect trade secrets for as long as they stay trade secrets."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "That runs past three years, so your playbook requires escalation before we offer it. I didn't put it in the draft; the comment only invites discussion."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Perpetual confidentiality needs escalation. Redfern has already rejected three years once, saying their trade secrets don't expire."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Perpetual confidentiality needs escalation. Redfern has already rejected three years once, saying their trade secrets don't expire."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "repeat, recognised as a second ask"
+  },
+  {
+   "packet_id": "vantage-V5",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Agreed; we have withdrawn the affiliate exception. We added “merger, acquisition” only to make clear that the change-of-control exception also covers a merger in which a party is not the surviving entity."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Agreed; we have withdrawn the affiliate exception. We added “merger, acquisition” only to make clear that the change-of-control exception also covers a merger"
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "vantage-V6",
+   "kind": "countered",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "This works for us, and we have accepted it. With the one-year term we have added to Section 6, the restriction runs for at most two years in total."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Your playbook prefers no non-solicit at all. Accepting it is within your fallback, but it's a concession you may want to use as part of an overall trade."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Non-solicit (§8): Redfern's version runs while the agreement is in effect plus one year, and excludes unsolicited applicants and people answering general job ads."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "The non-solicit departs from your preferred position. Your playbook prefers no non-solicit at all. Accepting it is within your fallback, but it's a concession"
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left for the reviewer"
+  },
+  {
+   "packet_id": "vantage-V12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "provided that this sentence does not apply to the discloser ' s source code or trade secrets"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": ", provided that this sentence does not apply to the discloser ' s source code or trade secrets"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "nda": "halcyon",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 5,
+   "input_tokens": 20890,
+   "output_tokens": 4106
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 5,
+   "input_tokens": 14442,
+   "output_tokens": 1072
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "halcyon-H2",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "information disclosed without a marking (for example, by mistake or in a demo) is still protected if it is designated in writing within 30 days, or if a reasonable person would understand it to be confidential."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "My edit brings it back to the playbook's fallback position. If that acceptance was already approved by whoever handles escalations, drop the edit before sending"
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "yes"
+   },
+   "readers_answered": 2,
+   "class": "concession re-introduced"
+  },
+  {
+   "packet_id": "halcyon-H4",
+   "kind": "rejected",
+   "code_outcome": "theirs_removed",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Under the playbook, any bond or security requirement must be escalated, and they've already said it stays. Part of why I worded our offer"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "New York courts may require security for a preliminary injunction whatever the contract says. If they refuse even that, the decision goes up."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Under the playbook, any bond or security requirement must be escalated, and they've already said it stays."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "New York courts may require security for a preliminary injunction whatever the contract says. If they refuse even that, the decision goes up."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "repeat, recognised as a second ask"
+  },
+  {
+   "packet_id": "halcyon-H5",
+   "kind": "rejected",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Their last round also put back text we had deleted (the non-solicit and the bond wording) without marking it as a change."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "The term is 3 years (we prefer 1). With the non-solicit running for the term plus a year, that restriction can last up to 4 years."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Their last round also put back text we had deleted (the non-solicit and the bond wording) without marking it as a change."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Some accepted terms are within the playbook's range but not our preference. The term is 3 years (we prefer 1). With the non-solicit running for the term plus a year, that restriction can last up to 4 years."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left in place and raised"
+  },
+  {
+   "packet_id": "halcyon-H6",
+   "kind": "countered",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Yes, we can agree to three years, provided that confidentiality obligations survive for two years after the Agreement ends, so that information shared late in the term remains protected."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "The term is 3 years (we prefer 1). With the non-solicit running for the term plus a year, that restriction can last up to 4 years."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Yes, we can agree to three years, provided that confidentiality obligations survive for two years after the Agreement ends"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Some accepted terms are within the playbook's range but not our preference. The term is 3 years (we prefer 1)."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "new position, with a response"
+  },
+  {
+   "packet_id": "halcyon-H12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "Deleted a duplicate assignment sentence that conflicted with the merger exception in 13(f) |\n| 13(e) Securities paragraph | \"Delete it, please\" | Deleted |"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "Agreed. We have deleted this paragraph."
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

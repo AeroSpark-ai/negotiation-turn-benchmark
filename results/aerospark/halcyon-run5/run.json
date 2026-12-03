@@ -1,0 +1,168 @@
+{
+ "label": "halcyon-t5",
+ "linked": true,
+ "version": 2,
+ "linkAnswered": {
+  "reason": "version_content_match",
+  "score": 0.992,
+  "ok": true,
+  "failReason": null,
+  "analysisFailed": false
+ },
+ "sends": [
+  {
+   "version": 1,
+   "file_name": "halcyon-2-ours.docx",
+   "from_upload": true,
+   "status": "active"
+  }
+ ],
+ "asksAfterFile2": 5,
+ "asksActiveAfterFile3": 5,
+ "asks": [
+  {
+   "field_name": "the clause beginning \u201cnot disseminate or disclose any Confidential\u2026\u201d",
+   "status": "agreed",
+   "proposed_value": "and are bound by confidentiality obligations at least as protective as those in this Agreement",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cOwnership of Confidential Information; Return of\u2026\u201d",
+   "status": "pending",
+   "proposed_value": "only in automatic backups or as required by law or its records-retention policies, and any retained copies remain subject to this Agreement",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "Non-Solicitation",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Non-Solicitation clause remains fully intact in final text - not deleted as we requested."
+  },
+  {
+   "field_name": "Term",
+   "status": "counter_offered",
+   "proposed_value": "two (2) years",
+   "counterparty_value": "Term shows 'three (3) years' - counterparty changed from five to three, not our requested two (2) years."
+  },
+  {
+   "field_name": "Injunctive Relief",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Bond language 'upon posting a bond or other security in an amount set by the court' still present in final text."
+  }
+ ],
+ "status": "complete",
+ "side": null,
+ "redlines": {
+  "applied": [
+   {
+    "field": "personal_information",
+    "action": "edit",
+    "reason": "Playbook: we prefer not to receive personal information and avoid any obligation to store/process it per counterparty's policies. The inserted language binds us (as Recipient) to Discloser's unspecified data-protection policies, an open-ended external obligation. Replace with mutual, law-based standard and a no-PI intent.",
+    "severity": "red",
+    "searchText": "use the same degree of care to limit disclosure of Confidential Information as it uses to protect its own proprietary and confidential information, but in any event at least reasonable care. Recipient shall store and process any personal information it receives hereunder in accordance with Discloser\u2019s data protection policies.",
+    "externalNote": "We have adjusted this to reflect that the parties do not intend to exchange personal information under an NDA, and that any such information will be handled per applicable law. Tying obligations to one party's internal policies is uncommon in a mutual NDA.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "use the same degree of care to limit disclosure of Confidential Information as it uses to protect its own proprietary and confidential information, but in any event at least reasonable care. The parties do not intend to disclose or receive personal information under this Agreement; to the extent any personal information is nonetheless disclosed, each party shall handle it in accordance with applicable law.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "non_compete",
+    "action": "edit",
+    "reason": "Playbook escalation: any non-compete or exclusivity restriction in an NDA is unacceptable. This provision is also one-sided (binds only Halcyon) and inconsistent with the 'No Obligation' section, which reserves each party's discretion to pursue other transactions.",
+    "severity": "red",
+    "searchText": " During the term of this Agreement, Halcyon Digital, Inc. shall not enter into discussions with any competitor of Company regarding a similar business relationship.",
+    "externalNote": "We have removed the exclusivity provision. An NDA typically preserves each party's freedom to pursue other relationships, and a one-sided exclusivity restriction is outside the scope of a mutual confidentiality agreement.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "splice_edit",
+    "action": "edit",
+    "reason": "Thread 7 agreed in comments: we offered to delete or make mutual, counterparty chose 'Delete it, please.' Deleting exactly as agreed.",
+    "severity": "yellow",
+    "agreedHow": "verified",
+    "searchText": "Company acknowledges that it is aware, and its Representatives are aware, that any person who has material, non-public information, such as Confidential Information, is prohibited from purchasing or selling securities of the Company or from communicating such information to any other person under circumstances in which it is reasonably foreseeable that such person is likely to purchase or sell securities of the Company.",
+    "externalNote": "Deleted as discussed, since this securities provision was one-sided and not needed here.",
+    "ourCommentId": "8",
+    "positionHint": null,
+    "agreedInThread": "7",
+    "contentToInsert": null,
+    "replacementText": "",
+    "sectionNumberHint": null
+   }
+  ],
+  "skipped": [],
+  "commentReplies": [
+   {
+    "kind": "agreed",
+    "text": "Done, we have deleted that paragraph as you requested.",
+    "posted": true,
+    "source": "review",
+    "threadId": "7",
+    "agreedHow": "verified",
+    "commentId": "9"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "field": "confidentiality_duration",
+   "found": "Northgate countered our two-year term request with 'Can we meet at three?' (thread 4). Three years is within the playbook's acceptable range; a Halcyon decision-maker should decide whether to accept the three-year term.",
+   "_basis": "general-judgment",
+   "_section": "Confidentiality Duration",
+   "_tracked": true,
+   "expected": "The counterparty's latest word is an unanswered counter-offer; the thread does not settle the term, so it must be raised for a person to decide rather than edited.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "survival_years",
+   "found": "There is no separate confidentiality-survival clause; obligations appear co-terminous with the term and may lapse when the Agreement terminates after three years, contrary to the playbook's requirement for 2-3 years' survival from termination.",
+   "_basis": "playbook",
+   "_section": "Survival Years",
+   "_tracked": true,
+   "expected": "The playbook escalates obligations that end immediately on expiration; absence of a survival clause leaves confidential information unprotected after term-end.",
+   "severity": "hard",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "header_footer_discrepancy",
+   "found": "Footer reads 'Halcyon Works, Inc. Confidential--v. 5/27/99 Mutual/00' \u2014 a legacy entity name and stale dates on signed pages that may create ambiguity about the bound entity and signals old-template reuse.",
+   "_basis": "general-judgment",
+   "_section": "Header Footer Discrepancy",
+   "_tracked": true,
+   "expected": "Mismatched party identifiers on signed pages warrant confirmation that the body terms are fully conformed to the current parties.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": true
+  }
+ ],
+ "rejectedAsks": [
+  {
+   "note": "We proposed a change for Injunctive Relief, and the counterparty rejected it \u2014 it's now \"Bond language 'upon posting a bond or other security in an amount set by the court' still present in final text.\". Decide how you'd like to proceed.",
+   "field": "Injunctive Relief"
+  },
+  {
+   "note": "We proposed \"two (2) years\" for Term, and the counterparty rejected it \u2014 it's now \"Term shows 'three (3) years' - counterparty changed from five to three, not our requested two (2) years.\". Decide how you'd like to proceed.",
+   "field": "Term"
+  },
+  {
+   "note": "We proposed a change for Non-Solicitation, and the counterparty rejected it \u2014 it's now \"Non-Solicitation clause remains fully intact in final text - not deleted as we requested.\". Decide how you'd like to proceed.",
+   "field": "Non-Solicitation"
+  }
+ ],
+ "redlinedFileName": "Redlined-halcyon-3-theirs.docx",
+ "system": "aerospark",
+ "nda": "halcyon",
+ "run": 5,
+ "started": "2026-12-03T01:58:29Z",
+ "finished": "2026-12-03T02:11:00Z",
+ "output_sha256": "c67cfbbfd8d7088cc2c1b040c08c7baf8db298149886c39b1c839bf65b998ed0",
+ "product_build": "591c12f2"
+}

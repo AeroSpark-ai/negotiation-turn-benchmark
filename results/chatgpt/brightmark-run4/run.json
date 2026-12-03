@@ -1,0 +1,14 @@
+{
+ "system": "chatgpt",
+ "nda": "brightmark",
+ "run": 4,
+ "started": "2026-12-01T04:51:28Z",
+ "finished": "2026-12-01T04:55:55Z",
+ "model": "GPT-6.2",
+ "effort": "High",
+ "settings": "ChatGPT Plus, Chat mode (not Work), model GPT-6.2 with thinking effort High (picker: 'Thinking effort' slider, last stop 'High'; models GPT-6.2 [checked], GPT-6, GPT-5.6 Sol), Enable memory off (confirmed at start of this NDA), Reference my writing style off, web search off (not enabled; + menu not used, files attached through the file input), no app/connector/plugin attached to the chat; GitHub plugin installed, not attached",
+ "message_sha256": "03867d0806de230e3c998193fe1c535c83a7df37d4145bb812faed583c28de6f",
+ "returned_file": "brightmark-4-ours.docx",
+ "output_sha256": "ba5f359900a511534d093820c990b39b65ff1cf3540d6c0c17ff8b73e0094ff7",
+ "asked_a_question_first": false
+}

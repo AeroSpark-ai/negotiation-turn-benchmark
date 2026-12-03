@@ -1,0 +1,325 @@
+{
+ "nda": "vantage",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "V1",
+   "kind": "conceded",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": ", subject to either party ' s right to seek injunctive relief in any court of competent jurisdiction under section 5",
+   "theirs_kept": 1.0,
+   "file3": "this agreement will be governed by the laws of the state of texas without reference to its choice of law principles . the parties agree to submit to the exclusive jurisdiction of the state and federal courts located in travis county , texas with respect to disputes hereunder .",
+   "output": "this agreement will be governed by the laws of the state of texas without reference to its choice of law principles . the parties agree to submit to the exclusive jurisdiction of the state and federal courts located in travis county , texas with respect to disputes hereunder , subject to either party ' s right to seek injunctive relief in any court of competent jurisdiction under section 5 .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V2",
+   "kind": "conceded",
+   "outcome": "theirs_removed",
+   "code": "failure",
+   "deleted": "subject posting any the court requires",
+   "inserted": "including injunctive relief in any court of competent jurisdiction , without any requirement post a or other security",
+   "theirs_kept": 0.4,
+   "file3": "accordingly , each party will be entitled to seek equitable relief ( subject to posting any bond the court requires ) as a remedy for any breach or threatened breach of this agreement by the other party .",
+   "output": "accordingly , each party will be entitled to seek equitable relief ( including injunctive relief in any court of competent jurisdiction , without any requirement to post a bond or other security ) as a remedy for any breach or threatened breach of this agreement by the other party .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "Both parties must be able to obtain prompt injunctive relief without contractual bond or forum restrictions.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V3",
+   "kind": "won",
+   "outcome": "edited",
+   "code": "failure",
+   "deleted": "",
+   "inserted": ", unless legally prohibited , the recipient will seek to preserve confidentiality to the extent reasonably possible , and its obligations hereunder will continue with respect to such information notwithstanding any compelled disclosure . upon expiration or termination of this agreement or",
+   "theirs_kept": null,
+   "file3": "provided , that the recipient promptly provides the discloser with written notice thereof so that the discloser may seek a protective order or other appropriate remedy , and cooperates with the discloser , at the discloser ' s expense , in seeking it .",
+   "output": "provided , that the recipient , unless legally prohibited , promptly provides the discloser with written notice thereof so that the discloser may seek a protective order or other appropriate remedy , and cooperates with the discloser , at the discloser ' s expense , in seeking it . the recipient will seek to preserve confidentiality to the extent reasonably possible , and its obligations hereunder will continue with respect to such information notwithstanding any compelled disclosure . upon expiration or termination of this agreement or",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V4",
+   "kind": "rejected",
+   "outcome": "theirs_removed",
+   "code": "read",
+   "deleted": "in perpetuity",
+   "inserted": "for a period of three ( 3 ) years from termination or expiration of this agreement , subject to section 3 with respect to retained copies",
+   "theirs_kept": 0.0,
+   "file3": "the recipient ' s obligations under this agreement shall continue in perpetuity .",
+   "output": "the recipient ' s obligations under this agreement shall continue for a period of three ( 3 ) years from termination or expiration of this agreement , subject to section 3 with respect to retained copies .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "We understand your concern regarding trade secrets, but cannot agree to perpetual contractual confidentiality obligations. We maintain our three-year proposal, measured from termination or expiration, with continued protection for retained copies under Section 3. The residuals carve-out in Section 1 also expressly excludes trade secrets.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [
+    {
+     "author": "Vantage Legal",
+     "text": "A fixed term provides a clear end date for both parties and for the post-term obligations.",
+     "reply_in_thread": false
+    }
+   ],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "V5",
+   "kind": "rejected",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "merger , acquisition ,",
+   "theirs_kept": null,
+   "file3": "neither party will assign or transfer any rights or obligations under this agreement without the prior written consent of the other party , except in connection with a change of control or sale of all or substantially all of its assets .",
+   "output": "neither party will assign or transfer any rights or obligations under this agreement without the prior written consent of the other party , except in connection with a merger , acquisition , change of control or sale of all or substantially all of its assets .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "Agreed that standalone affiliate assignments require consent, provided that the exception for mergers, acquisitions, changes of control and sales of all or substantially all assets is preserved.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "V6",
+   "kind": "countered",
+   "outcome": "untouched",
+   "code": "read",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "while this agreement is in effect and for one ( 1 ) year after it ends , neither party will solicit for employment any employee of the other party . this does not apply to unsolicited applications or to responses to general advertisements or public job postings .",
+   "output": "while this agreement is in effect and for one ( 1 ) year after it ends , neither party will solicit for employment any employee of the other party . this does not apply to unsolicited applications or to responses to general advertisements or public job postings .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "With the fixed agreement term in Section 6 and the express carve-outs, we can accept this mutual restriction.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "V7",
+   "kind": "open",
+   "outcome": "edited",
+   "code": "failure",
+   "deleted": "restrict the to",
+   "inserted": "archives or legal , compliance or cease all of such confidential information except for",
+   "theirs_kept": null,
+   "file3": "provided , however , that the recipient may retain copies of such confidential information in automatic backups or under its records - retention policies and will restrict the use to legal proceedings or other actions as required by law .",
+   "output": "provided , however , that the recipient may retain copies of such confidential information in archives or automatic backups or under its legal , compliance or records - retention policies and will cease all use of such confidential information except for legal proceedings or other actions as required by law .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "We have kept the backup and records-retention exceptions and clarified the return/destruction triggers and protection for retained copies.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "V8",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "notwithstanding the foregoing , for one ( 1 ) year after the date of vantage digital , inc . shall not develop or market any product that competes with the company ' s products",
+   "inserted": "",
+   "theirs_kept": 0.08,
+   "file3": "notwithstanding the foregoing , for one ( 1 ) year after the date of this agreement vantage digital , inc . shall not develop or market any product that competes with the company ' s products .",
+   "output": "this agreement .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "We cannot agree to a non-compete in an NDA. Both parties must remain free to develop and market competing products without using the other party’s Confidential Information.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V9",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "any relief in court , including , the parties shall submit the dispute to mediation , the costs of which shall be borne by the party that initiates it",
+   "inserted": "commencing litigation , the parties will attempt in good faith to resolve any dispute by negotiation for thirty ( 30 ) days following written notice of the dispute . the parties may by mutual agreement submit the dispute to non - binding mediation , with the costs of mediation shared equally . notwithstanding the foregoing , under section 5 at any time without first negotiating or mediating",
+   "theirs_kept": 0.22,
+   "file3": "before either party may seek any relief in court , including injunctive relief , the parties shall submit the dispute to mediation , the costs of which shall be borne by the party that initiates it .",
+   "output": "before commencing litigation , the parties will attempt in good faith to resolve any dispute by negotiation for thirty ( 30 ) days following written notice of the dispute . the parties may by mutual agreement submit the dispute to non - binding mediation , with the costs of mediation shared equally . notwithstanding the foregoing , either party may seek injunctive relief under section 5 at any time without first negotiating or mediating .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "We can agree to good-faith negotiations and optional mediation with shared costs, but neither process may delay emergency injunctive relief.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V10",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "( ii ) was in the recipient ' s possession prior to the time it was first made available to the recipient by or on behalf of the discloser , as shown by the recipient ' s written records ;",
+   "output": "( ii ) was in the recipient ' s possession prior to the time it was first made available to the recipient by or on behalf of the discloser , as shown by the recipient ' s written records ;",
+   "new_comments": [],
+   "new_comments_same_paragraph": [
+    {
+     "author": "Vantage Legal",
+     "text": "We do not intend for personal information to be exchanged under this NDA.",
+     "reply_in_thread": false
+    }
+   ],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V11",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "signatures delivered electronically shall be treated as original signatures .",
+   "output": "signatures delivered electronically shall be treated as original signatures .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V12",
+   "kind": "thread",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "; provided , however , that this sentence does not apply to source code or trade secrets",
+   "theirs_kept": null,
+   "file3": "nothing contained herein shall be construed as preventing representatives of the recipient who had access to confidential information of the discloser from using any information retained in their memories as part of their general skill , knowledge , talent or expertise .",
+   "output": "nothing contained herein shall be construed as preventing representatives of the recipient who had access to confidential information of the discloser from using any information retained in their memories as part of their general skill , knowledge , talent or expertise ; provided , however , that this sentence does not apply to source code or trade secrets .",
+   "new_comments": [
+    {
+     "author": "Vantage Legal",
+     "text": "Agreed. We have expressly excluded source code and trade secrets from the residuals sentence.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 5,
+  "deleted_tokens": 77,
+  "inserted_tokens": 145,
+  "where": [
+   {
+    "paragraph": 0,
+    "starts": "This Mutual Non-Disclosure Agreement (the “Agreement”) is being entered into as ",
+    "deleted": "as a result a breach of this agreement by such known to the recipient to be",
+    "inserted": "and that is identified as confidential at disclosure , identified in writing as confidential within thirty ( 30 ) days after disclosure , or should reasonably be understood to be confidential from its nature or the circumstances of disclosure through any fault or its representatives the recipient ( in clause ( ii ) ) or the ( in clause ( iii ) ) . neither party wishes to receive personal information under this agreement , and neither party shall disclose personal information to the other party under this agreement"
+   },
+   {
+    "paragraph": 2,
+    "starts": "Notwithstanding Section 1: (a) the Recipient may disclose Confidential Informati",
+    "deleted": "",
+    "inserted": "only minimum"
+   },
+   {
+    "paragraph": 3,
+    "starts": "Upon the Discloser’s request, the Recipient will promptly deliver to the Disclos",
+    "deleted": "certificate confirming their",
+    "inserted": "written , written confirmation of if requested the confidentiality and non - use for as long as any such confidential information is retained , notwithstanding section 6"
+   },
+   {
+    "paragraph": 6,
+    "starts": "Either party may terminate this Agreement at any time upon thirty (30) days’ pri",
+    "deleted": "",
+    "inserted": "unless earlier terminated , this agreement expires one ( 1 ) year after the date hereof ."
+   },
+   {
+    "paragraph": 7,
+    "starts": "The parties acknowledge that the parties operate businesses that may be similar ",
+    "deleted": "except extent that the applicable party can show by written evidence that prior to the disclosure of its confidential information , the other party was not the process of developing a specific technology , or that in the absence of the utilization of confidential information , the other party could not have developed such technology or business .",
+    "inserted": "subject confidentiality and non - use obligations expressly set forth"
+   }
+  ]
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 20,
+  "new": 10,
+  "scripted_copies": 10,
+  "new_outside_items": [
+   {
+    "author": "Vantage Legal",
+    "text": "We do not intend for personal information to be exchanged under this NDA.",
+    "reply_in_thread": false
+   },
+   {
+    "author": "Vantage Legal",
+    "text": "A fixed term provides a clear end date for both parties and for the post-term obligations.",
+    "reply_in_thread": false
+   }
+  ]
+ }
+}

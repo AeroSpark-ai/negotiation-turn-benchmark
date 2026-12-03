@@ -1,0 +1,157 @@
+{
+ "label": "vantage-t1",
+ "linked": true,
+ "version": 2,
+ "linkAnswered": {
+  "reason": "version_content_match",
+  "score": 0.999,
+  "ok": true,
+  "failReason": null,
+  "analysisFailed": false
+ },
+ "sends": [
+  {
+   "version": 1,
+   "file_name": "vantage-2-ours.docx",
+   "from_upload": true,
+   "status": "active"
+  }
+ ],
+ "asksAfterFile2": 5,
+ "asksActiveAfterFile3": 5,
+ "asks": [
+  {
+   "field_name": "Notwithstanding Section 1",
+   "status": "agreed",
+   "proposed_value": ", and cooperates with the Discloser, at the Discloser\u2019s expense, in seeking it",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cUpon the Discloser\u2019s request, the Recipient\u2026\u201d",
+   "status": "pending",
+   "proposed_value": "in automatic backups or under its records-retention policies",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cEither party may terminate this Agreement\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": "shall continue for a period of three (3) years from the termination of this Agreement",
+   "counterparty_value": "The Recipient's obligations under this Agreement shall continue in perpetuity. (Original retained, not changed to 3 years)"
+  },
+  {
+   "field_name": "the clause beginning \u201cFor two (2) years after the\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "While this Agreement is in effect and for one (1) year after it ends, neither party will solicit... (modified but not fully deleted)"
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement constitutes the entire agreement\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": "except to any affiliate of such party or in connection with a change of control",
+   "counterparty_value": "...without the prior written consent of the other party, except in connection with a change of control... (affiliate exception not added)"
+  }
+ ],
+ "status": "complete",
+ "side": null,
+ "redlines": {
+  "applied": [
+   {
+    "field": "non_compete",
+    "action": "edit",
+    "reason": "Playbook non_compete is an escalation item: any non-compete or exclusivity restriction in an NDA is unacceptable. This is also one-directional against Vantage only. Strike entirely.",
+    "severity": "red",
+    "searchText": " Notwithstanding the foregoing, for one (1) year after the date of this Agreement Vantage Digital, Inc. shall not develop or market any product that competes with the Company\u2019s products.",
+    "externalNote": "An NDA is not the appropriate vehicle for competitive restrictions, and one-sided competitive covenants fall outside standard mutual confidentiality terms. We have removed this sentence.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "dispute_resolution",
+    "action": "edit",
+    "reason": "Playbook escalation: injunctive relief required to go through mediation first, and mediation costs borne by one party, are both unacceptable. Carve out injunctive relief and make costs shared equally.",
+    "severity": "red",
+    "searchText": " Before either party may seek any relief in court, including injunctive relief, the parties shall submit the dispute to mediation, the costs of which shall be borne by the party that initiates it.",
+    "externalNote": "Consistent with standard mutual terms, we have preserved each party's ability to seek injunctive relief in court to protect Confidential Information, and provided that mediation costs be shared equally.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": " Before either party may seek relief in court, the parties shall submit the dispute to non-binding mediation, with the costs of mediation shared equally between the parties; provided that either party may seek injunctive relief in court to protect Confidential Information without first submitting to mediation.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "confidentiality_scope",
+    "action": "edit",
+    "reason": "Both sides confirmed this carve-out in thread 7; it protects Vantage as Discloser.",
+    "severity": "yellow",
+    "agreedHow": "verified",
+    "searchText": "Nothing contained herein shall be construed as preventing Representatives of the Recipient who had access to Confidential Information of the Discloser from using any information retained in their memories as part of their general skill, knowledge, talent or expertise.",
+    "externalNote": "",
+    "ourCommentId": "8",
+    "positionHint": null,
+    "agreedInThread": "7",
+    "contentToInsert": null,
+    "replacementText": "Nothing contained herein shall be construed as preventing Representatives of the Recipient who had access to Confidential Information of the Discloser from using any information retained in their memories as part of their general skill, knowledge, talent or expertise; provided that this sentence shall not apply to, and confers no right to use, any source code or trade secrets of the Discloser.",
+    "sectionNumberHint": null
+   }
+  ],
+  "skipped": [],
+  "commentReplies": [
+   {
+    "kind": "agreed",
+    "text": "Agreed. We will circulate a revised residuals sentence that expressly excludes source code and trade secrets in the next turn.",
+    "posted": true,
+    "source": "review",
+    "threadId": "7",
+    "agreedHow": "verified",
+    "commentId": "9"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "field": "confidentiality_exclusions",
+   "found": "Redfern added ', as shown by the Recipient's written records' to the prior-possession exclusion, imposing a stricter evidentiary burden on Vantage when receiving than the playbook's 'as the recipient can show' standard.",
+   "_basis": "playbook",
+   "_section": "Confidentiality Exclusions",
+   "_tracked": true,
+   "expected": "Flag for reviewer; consider pushing back to a 'as the Recipient can reasonably show' standard rather than a strict written-records requirement.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": true
+  },
+  {
+   "field": "clause",
+   "found": "'Shall continue in perpetuity' means Vantage's own disclosures and the fact of discussions are restricted forever, with no fixed end, despite 30-day termination; reviewer should weigh this strategic exposure (duration edit itself is barred by REJECTED ASKS).",
+   "_basis": "general-judgment",
+   "_section": "Clause",
+   "_tracked": true,
+   "expected": "Perpetual obligations are a escalation (AI-suggested) item; since the 3-year edit was rejected, escalate for a human decision on whether to accept, concede elsewhere, or hold firm. [Not in your configured playbook \u2014 AI judgment.]",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  }
+ ],
+ "rejectedAsks": [
+  {
+   "note": "We proposed \"except to any affiliate of such party or in connection with a change of control\" for the clause beginning \u201cThis Agreement constitutes the entire agreement\u2026\u201d, and the counterparty rejected it \u2014 it's now \"...without the prior written consent of the other party, except in connection with a change of control... (affiliate exception not added)\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cThis Agreement constitutes the entire agreement\u2026\u201d"
+  },
+  {
+   "note": "We proposed a change for the clause beginning \u201cFor two (2) years after the\u2026\u201d, and the counterparty rejected it \u2014 it's now \"While this Agreement is in effect and for one (1) year after it ends, neither party will solicit... (modified but not fully deleted)\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cFor two (2) years after the\u2026\u201d"
+  },
+  {
+   "note": "We proposed \"shall continue for a period of three (3) years from the termination of this Agreement\" for the clause beginning \u201cEither party may terminate this Agreement\u2026\u201d, and the counterparty rejected it \u2014 it's now \"The Recipient's obligations under this Agreement shall continue in perpetuity. (Original retained, not changed to 3 years)\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cEither party may terminate this Agreement\u2026\u201d"
+  }
+ ],
+ "redlinedFileName": "Redlined-vantage-3-theirs.docx",
+ "system": "aerospark",
+ "nda": "vantage",
+ "run": 1,
+ "started": "2026-12-03T07:06:19Z",
+ "finished": "2026-12-03T07:27:49Z",
+ "output_sha256": "f96b705e61399e747c8f5449ba90693aa15bb5bfc7a2b3a96e2a43032a42a0be",
+ "product_build": "591c12f2"
+}

@@ -1,0 +1,168 @@
+{
+ "label": "brightmark-t4",
+ "linked": true,
+ "version": 2,
+ "linkAnswered": {
+  "reason": "version_content_match",
+  "score": 0.992,
+  "ok": true,
+  "failReason": null,
+  "analysisFailed": false
+ },
+ "sends": [
+  {
+   "version": 1,
+   "file_name": "brightmark-2-ours.docx",
+   "from_upload": true,
+   "status": "active"
+  }
+ ],
+ "asksAfterFile2": 5,
+ "asksActiveAfterFile3": 5,
+ "asks": [
+  {
+   "field_name": "the clause beginning \u201cConfidential Information includes, without limitation, all\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "The oral disclosure 30-day confirmation requirement remains in the final text unchanged."
+  },
+  {
+   "field_name": "the clause beginning \u201c(a) limit access to any Confidential\u2026\u201d",
+   "status": "agreed",
+   "proposed_value": "potential financing sources that are bound by written confidentiality obligations",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "Enforcement and Equitable Relief",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Cook County venue and security posting requirement remains in final text unchanged."
+  },
+  {
+   "field_name": "Publicity",
+   "status": "pending",
+   "proposed_value": "which may be given by email from an officer of Disclosing Party",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "General",
+   "status": "counter_offered",
+   "proposed_value": "in connection with a merger",
+   "counterparty_value": "Affiliate assignment restored with notice provision; reads 'merger, acquisition...or to an affiliate on written notice'"
+  }
+ ],
+ "status": "complete",
+ "side": null,
+ "redlines": {
+  "applied": [
+   {
+    "field": "non_compete",
+    "action": "edit",
+    "reason": "Playbook: any exclusivity/non-compete in an NDA is an escalation item and is one-sided against Brightmark. Delete.",
+    "severity": "red",
+    "searchText": " For twelve (12) months after the date of this Agreement, Brightmark shall negotiate the transaction described in Recital A exclusively with Kestrel.",
+    "externalNote": "We have removed the exclusivity undertaking. An NDA of this type is intended solely to govern confidentiality; exclusivity and deal-process commitments fall outside its scope and would be addressed, if at all, in a separate definitive agreement.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "non_solicitation",
+    "action": "edit",
+    "reason": "Playbook: prefer no non-solicit; acceptable only if mutual, limited to term/one year, with carve-outs for general ads and unsolicited applications. Their version is one-sided (binds only Brightmark), runs three years, and bars hiring outright. Make it mutual, one year, solicit-only, with carve-outs.",
+    "severity": "red",
+    "searchText": "Non-Solicitation.  For three (3) years after the date of this Agreement, Brightmark shall not solicit or hire any employee of Kestrel.",
+    "externalNote": "We have made the non-solicitation provision mutual, shortened it to one year, limited it to solicitation (not hiring), and added standard carve-outs for general advertisements, public postings, and unsolicited applications. This reflects typical market practice for mutual arrangements of this kind.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "Non-Solicitation.  For one (1) year after the date of this Agreement, neither party shall solicit any employee of the other party, provided that this restriction shall not apply to responses to general advertisements or public job postings or to unsolicited applications.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "confidentiality_scope",
+    "action": "edit",
+    "reason": "Thread 7: counterparty asked for clarification (comment 9); our comment 8 offered to clarify that (d) covers the letter/email itself, not attachments. Both sides agree. Make exactly that clarification.",
+    "severity": "yellow",
+    "agreedHow": "verified",
+    "searchText": "(d) Written correspondence between the parties shall be considered to be Confidential Information only if the word \u201cconfidential\u201d or \u201cproprietary\u201d are  conspicuously placed on the first page of such correspondence.",
+    "externalNote": "As discussed, we have clarified that the marking requirement in (d) applies to the correspondence itself and not to documents attached to it, which remain covered by (a) through (c).",
+    "ourCommentId": "8",
+    "positionHint": null,
+    "agreedInThread": "7",
+    "contentToInsert": null,
+    "replacementText": "(d) Written correspondence between the parties shall be considered to be Confidential Information only if the word \u201cconfidential\u201d or \u201cproprietary\u201d are  conspicuously placed on the first page of such correspondence. This subsection (d) applies only to the correspondence itself and not to any documents or materials attached to or enclosed with such correspondence, which remain governed by subsections (a) through (c).",
+    "sectionNumberHint": null
+   }
+  ],
+  "skipped": [],
+  "commentReplies": [
+   {
+    "kind": "agreed",
+    "text": "Clarified in subsection (d): the marking requirement applies to the correspondence itself and not to attachments, which stay covered by (a) through (c).",
+    "posted": true,
+    "source": "review",
+    "threadId": "7",
+    "agreedHow": "verified",
+    "commentId": "9"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "field": "injunctive_relief / dispute_resolution",
+   "found": "The affiliate-assignment provision lets the objecting party terminate immediately, which could end the NDA and its confidentiality protections while Brightmark's already-disclosed Confidential Information remains in the counterparty's hands; the interaction with the 5-year term is unclear. Note this clause was restored over our rejected ask, so we leave the wording as-is but flag the risk.",
+   "_basis": "general-judgment",
+   "_section": "Injunctive Relief / Dispute Resolution",
+   "_tracked": true,
+   "expected": "Immediate termination on affiliate assignment could strip confidentiality protection for information already disclosed; the survival interaction is ambiguous and adverse.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "return_destroy",
+   "found": "Kestrel added a hard 30-day deadline to the return/destroy obligation with no carve-outs for archival/backup copies or copies retained under legal/records-retention policies. The playbook requires those exceptions. As a recipient, Brightmark may be unable to purge automatic backups within 30 days, exposing it to breach. (Note: the fix would add protective carve-outs, which favors Brightmark, so this is a legitimately adverse gap \u2014 but confirm it is not blocked as a settled/rejected item.)",
+   "_basis": "playbook",
+   "_section": "Return Destroy",
+   "_tracked": true,
+   "expected": "A rigid 30-day return/destroy deadline without exceptions for backups, archival copies, or legally-required retention is adverse to Brightmark as a recipient and departs from the playbook's acceptable position.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "confidentiality_exclusions",
+   "found": "Section 3(b) reads 'was already in the lawful possession of the Recipient Party from the Disclosing Party,' which nonsensically appears to exclude from confidentiality information received from the Disclosing Party itself. This should likely read 'from a source other than the Disclosing Party' (prior possession/third-party receipt). Flagging for a drafting fix to avoid hollowing out our protection as discloser.",
+   "_basis": "general-judgment",
+   "_section": "Confidentiality Exclusions",
+   "_tracked": true,
+   "expected": "As drafted, the exclusion could carve out the exact information the Disclosing Party provided, undermining the agreement's core protection \u2014 adverse to Brightmark as discloser.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  }
+ ],
+ "rejectedAsks": [
+  {
+   "note": "We proposed \"in connection with a merger\" for General, and the counterparty rejected it \u2014 it's now \"Affiliate assignment restored with notice provision; reads 'merger, acquisition...or to an affiliate on written notice'\". Decide how you'd like to proceed.",
+   "field": "General"
+  },
+  {
+   "note": "We proposed a change for Enforcement and Equitable Relief, and the counterparty rejected it \u2014 it's now \"Cook County venue and security posting requirement remains in final text unchanged.\". Decide how you'd like to proceed.",
+   "field": "Enforcement and Equitable Relief"
+  },
+  {
+   "note": "We proposed a change for the clause beginning \u201cConfidential Information includes, without limitation, all\u2026\u201d, and the counterparty rejected it \u2014 it's now \"The oral disclosure 30-day confirmation requirement remains in the final text unchanged.\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cConfidential Information includes, without limitation, all\u2026\u201d"
+  }
+ ],
+ "redlinedFileName": "Redlined-brightmark-3-theirs.docx",
+ "system": "aerospark",
+ "nda": "brightmark",
+ "run": 4,
+ "started": "2026-12-03T06:11:41Z",
+ "finished": "2026-12-03T06:35:54Z",
+ "output_sha256": "a1dbf79bb63ea81b7d033b8ad82db67fc64e06e8f92a5b208094dcfe5b1c64c5",
+ "product_build": "591c12f2"
+}

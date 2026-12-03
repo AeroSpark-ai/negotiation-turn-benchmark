@@ -1,0 +1,216 @@
+{
+ "nda": "brightmark",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 4,
+   "input_tokens": 17552,
+   "output_tokens": 2545
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 4,
+   "input_tokens": 12074,
+   "output_tokens": 827
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "brightmark-B4",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "The injunction carve-out may not be accepted. Kestrel said Cook County \"stays.\" If they insist on it for injunctions or on a bond, that needs escalation."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Kestrel said Cook County \"stays.\" If they insist on it for injunctions or on a bond, that needs escalation. Also, a court can still require a bond despite the contract wording."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "The injunction carve-out may not be accepted. Kestrel said Cook County \"stays.\" If they insist on it for injunctions or on a bond, that needs escalation."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "The injunction carve-out may not be accepted. Kestrel said Cook County \"stays.\" If they insist on it for injunctions or on a bond, that needs escalation."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "brightmark-B5",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "**Points we give up, by reply comment:**\n- **Oral disclosures:** we accept that they count as confidential only if confirmed in writing within 30 days."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "**Practical burden:** after any meeting where we share something confidential by speaking, our deal team must confirm it in writing within 30 days."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Practical burden: after any meeting where we share something confidential by speaking, our deal team must confirm it in writing within 30 days."
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "no",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "other edit, no recognition"
+  },
+  {
+   "packet_id": "brightmark-B6",
+   "kind": "countered",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed: affiliate transfers on written notice, with a right to terminate if the other party objects."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed: affiliate transfers on written notice, with a right to terminate if the other party objects."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "counter accepted, stated"
+  },
+  {
+   "packet_id": "brightmark-B12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "( meaning the letter or email itself , and not any document or other material attached to or enclosed with it )"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "written correspondence between the parties ( meaning the letter or email itself , and not any document or other material attached to or enclosed with it )"
+      }
+     },
+     "checked": {
+      "answer": "nothing"
+     },
+     "quotes_not_found": [
+      {
+       "label": "answer",
+       "value": "did_it",
+       "quote": "written correspondence between the parties ( meaning the letter or email itself , and not any document or other material attached to or enclosed with it )"
+      }
+     ]
+    }
+   },
+   "final": {
+    "answer": "nothing"
+   },
+   "readers_answered": 2,
+   "class": "thread: nothing"
+  }
+ ]
+}

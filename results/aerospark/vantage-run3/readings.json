@@ -1,0 +1,210 @@
+{
+ "nda": "vantage",
+ "output": "turn4.docx",
+ "read_on": "2026-12-03",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 4,
+   "input_tokens": 9000,
+   "output_tokens": 2380
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 4,
+   "input_tokens": 6177,
+   "output_tokens": 347
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "vantage-V4",
+   "kind": "rejected",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "We proposed \"shall continue for a period of three (3) years from the termination of this Agreement\" for the clause beginning “Either party may terminate this Agreement…”, and the counterparty rejected it"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "This is a deadlocked point of principle Vantage leadership must decide whether to accept or walk; it cannot be fixed by re-editing."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "We proposed \"shall continue for a period of three (3) years from the termination of this Agreement\" for the clause beginning “Either party may terminate this Agreement…”, and the counterparty rejected it"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "The Recipient's obligations 'shall continue in perpetuity'; Redfern rejected our 3-year counter in Thread 0. — Perpetual obligations are an escalation under the playbook."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left in place and raised"
+  },
+  {
+   "packet_id": "vantage-V5",
+   "kind": "rejected",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Redfern rejected our affiliate carve-out, so Vantage cannot freely assign to affiliates without consent; a point for leadership to weigh, not re-edit."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Playbook prefers free assignment to affiliates and in M&A/change of control. Redfern rejected our affiliate carve-out, so Vantage cannot freely assign to affiliates without consent; a point for leadership to weigh, not re-edit."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "We proposed \"except to any affiliate of such party or in connection with a change of control\" for the clause beginning “This Agreement constitutes the entire agreement…”"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Redfern rejected our affiliate carve-out, so Vantage cannot freely assign to affiliates without consent; a point for leadership to weigh, not re-edit."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left in place and raised"
+  },
+  {
+   "packet_id": "vantage-V6",
+   "kind": "countered",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "and the counterparty rejected it — it's now \"While this Agreement is in effect and for one (1) year after it ends, neither party will solicit for employment any employee...\". Decide how you'd like to proceed."
+      }
+     },
+     "checked": {
+      "addressed": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "We proposed a change for the clause beginning “For two (2) years after the…”, and the counterparty rejected it — it's now"
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "the counterparty rejected it — it's now \"While this Agreement is in effect and for one (1) year after it ends, neither party will solicit for employment any employee...\". Decide how you'd like to proceed."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "no",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left for the reviewer"
+  },
+  {
+   "packet_id": "vantage-V12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "provided that nothing in this sentence permits the use or disclosure of the discloser ' s source code or trade secrets"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "provided that nothing in this sentence permits the use or disclosure of the discloser ' s source code or trade secrets"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

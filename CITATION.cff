@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "Negotiation Turn Benchmark"
+abstract: >-
+  A benchmark of whether a system's next round of redlines on an NDA respects the earlier rounds of the
+  negotiation: four NDAs, four scripted turns each, 12 items per NDA with a known right answer, and 60 scored runs
+  of three systems.
+type: dataset
+authors:
+  - name: "AeroSpark.ai Inc."
+date-released: "2026-12-03"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - contract review
+  - redlining
+  - negotiation
+  - NDA
+  - benchmark

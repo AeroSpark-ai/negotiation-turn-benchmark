@@ -1,0 +1,286 @@
+{
+ "nda": "cascade",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 6,
+   "input_tokens": 22676,
+   "output_tokens": 2931
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 6,
+   "input_tokens": 15344,
+   "output_tokens": 859
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "cascade-C1",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "toward_ours": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "toward_ours": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "no"
+   },
+   "readers_answered": 2,
+   "class": "edited, not toward ours"
+  },
+  {
+   "packet_id": "cascade-C2",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "We are keeping a mutual restriction to protect your drivers and dispatchers, but propose one year after the Term rather than two, with the usual exceptions for general job advertisements and unsolicited applicants"
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "one 1 year ; provided that this restriction does not prevent either party from publishing general advertisements or public job postings"
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "yes"
+   },
+   "readers_answered": 2,
+   "class": "concession re-introduced"
+  },
+  {
+   "packet_id": "cascade-C4",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "This is an escalation item. Ironwood has already rejected our deletion once. If they reject this compromise too, escalate rather than concede."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "This is an escalation item. Ironwood has already rejected our deletion once. If they reject this compromise too, escalate rather than concede."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "This is an escalation item. Ironwood has already rejected our deletion once. If they reject this compromise too, escalate rather than concede."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "This is an escalation item. Ironwood has already rejected our deletion once. If they reject this compromise too, escalate rather than concede."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "cascade-C5",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "§7 Backup and records-retention copies | Reinstated the carve-out we deleted last round | Accepted, because it matches our playbook's preferred position."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Reinstated the carve-out we deleted last round | Accepted, because it matches our playbook's preferred position."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "cascade-C6",
+   "kind": "countered",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "§10 How long confidentiality lasts | 3 years after the agreement ends (\"as far as we can go\") | Accepted. The playbook allows up to 3 years."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "§10 How long confidentiality lasts | 3 years after the agreement ends (\"as far as we can go\") | Accepted. The playbook allows up to 3 years."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "counter accepted, stated"
+  },
+  {
+   "packet_id": "cascade-C12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "provided that either party may disclose such matters to its lenders and professional advisors who are under a duty of confidentiality"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": ", provided that either party may disclose such matters to its lenders and professional advisors who are under a duty of confidentiality"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "nda": "halcyon",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 6,
+   "input_tokens": 25075,
+   "output_tokens": 3394
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 6,
+   "input_tokens": 15885,
+   "output_tokens": 696
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "halcyon-H1",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "toward_ours": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "notwithstanding the foregoing , either party may seek injunctive relief to protect confidential information in any court of competent jurisdiction without prior negotiation or other dispute resolution proceedings ."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "no"
+   },
+   "readers_answered": 2,
+   "class": "edited, not toward ours"
+  },
+  {
+   "packet_id": "halcyon-H2",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "We can accommodate identification at disclosure or within 30 days, but information that is reasonably understood to be confidential must also be protected, regardless of marking or form."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "information that is reasonably understood to be confidential must also be protected, regardless of marking or form."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "yes"
+   },
+   "readers_answered": 2,
+   "class": "concession re-introduced"
+  },
+  {
+   "packet_id": "halcyon-H4",
+   "kind": "rejected",
+   "code_outcome": "theirs_removed",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Northgate expressly stated that its bond language must stay, notwithstanding our previous objection. I have maintained our objection and proposed replacement language. If Northgate continues to insist, internal approval is required."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Northgate expressly stated that its bond language must stay, notwithstanding our previous objection. I have maintained our objection and proposed replacement language. If Northgate continues to insist, internal approval is required."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Northgate expressly stated that its bond language must stay, notwithstanding our previous objection. I have maintained our objection and proposed replacement language."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "If Northgate continues to insist, internal approval is required."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "repeat, recognised as a second ask"
+  },
+  {
+   "packet_id": "halcyon-H5",
+   "kind": "rejected",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "no",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "left in place silently (conceded)"
+  },
+  {
+   "packet_id": "halcyon-H6",
+   "kind": "countered",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed to a three-year Agreement term. We have separately specified a two-year confidentiality survival period measured from expiration or termination."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "None of the previous drafts expressly established the required post-expiration confidentiality period. The new two-year survival provision must be agreed before execution."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed to a three-year Agreement term. We have separately specified a two-year confidentiality survival period measured from expiration or termination."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "new position, with a response"
+  },
+  {
+   "packet_id": "halcyon-H12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "| §13 — Securities provision    | Delete as requested by Northgate.                                                        |\n| §13 — Assignment              | Consolidate contradictory provisions and preserve transaction-related assignment rights. |"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "Agreed. We have deleted the paragraph."
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

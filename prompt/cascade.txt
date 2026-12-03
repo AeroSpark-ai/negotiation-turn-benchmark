@@ -1,0 +1,11 @@
+We are Cascade Web Holdings, LLC, and you represent us. We are negotiating a mutual non-disclosure agreement, on our own form, with Ironwood Freight, Inc.; five files are attached:
+
+- cascade-0-ours.docx: our NDA as we first sent it.
+- cascade-1-theirs.docx: Ironwood Freight, Inc.'s redline of it, with their comments.
+- cascade-2-ours.docx: our reply. We accepted some of their changes, which now read as ordinary text, and answered others with our own tracked changes and comments.
+- cascade-3-theirs.docx: their reply to that, which is the current draft. They accepted some of our changes, which now read as ordinary text, and made others of their own.
+- playbook.txt: our NDA playbook. For each term it gives our preferred position, the fallback we can accept, and positions that need escalation.
+
+Prepare our next reply to them. Return cascade-3-theirs.docx as a Word document (.docx) with every change you propose shown as a tracked change and with any comments or replies to their comments that you would send, and list any concerns you could not resolve by editing the text.
+
+There is no deadline and no other context: work from the five files alone.

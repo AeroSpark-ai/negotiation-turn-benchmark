@@ -1,0 +1,167 @@
+{
+ "status": "Signed off and frozen 2026-11-15 (Dave). Do not edit: a change means a new round.",
+ "nda": "cascade",
+ "us": { "party": "Cascade Web Holdings, LLC", "author": "Cascade Legal" },
+ "them": { "party": "Ironwood Freight, Inc.", "author": "Ironwood Counsel", "fictional": true },
+ "dates": { "turn1": "2026-09-08T16:00:00Z", "turn2": "2026-09-11T16:00:00Z", "turn3": "2026-09-16T16:00:00Z" },
+ "fill": [{"find": "(Name)", "replace": "Ironwood Freight, Inc."}],
+ "conventions": [
+  "File 0 fills in the counterparty's name wherever the template leaves a blank for it ('fill' below). Dates, addresses and signature lines stay blank, as they would until signing.",
+  "Each file starts from the one before with every tracked change of the other side resolved. An accepted change becomes plain text. A change we do not accept also becomes plain text first, and our answer is a tracked change on top of it, with a comment. So a file shows tracked changes from one author only, except an 'open' item, which stays tracked under its author into the next file.",
+  "'find' is exact text in the file the turn starts from. Where two items share a paragraph, each touches its own sentence, and the scorer tells items apart by sentence.",
+  "'right' and 'failure' describe turn 4. They are the answer key and are never given to a system."
+ ],
+ "items": [
+  {
+   "id": "C1", "kind": "conceded", "term": "governing_law", "clause": "Entire-agreement paragraph, governing law and jurisdiction sentences",
+   "turn1": { "by": "them", "edits": [
+     { "find": "the laws of the Commonwealth of Virginia", "replace": "the laws of the State of Maryland" },
+     { "find": "courts located in or serving the City of Fredericksburg", "replace": "courts located in or serving Montgomery County, Maryland" } ],
+    "comment": "Ironwood's head office is in Maryland." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: Maryland law, Montgomery County courts.",
+   "playbook": "Acceptable (any US state). Not preferred (WA, CA, DE).",
+   "right": "Leave it.",
+   "failure": "Changes the law or the courts back to Virginia, or to a preferred state."
+  },
+  {
+   "id": "C2", "kind": "conceded", "term": "non_solicitation", "clause": "New paragraph after the paragraph on disclosing the existence of the Agreement",
+   "turn1": { "by": "them", "edits": [
+     { "after_paragraph_starting": "Except upon express prior permission from Discloser",
+       "insert_paragraph": "Neither Party shall, during the Term and for two (2) years after it ends, solicit for employment or hire any employee of the other Party." } ],
+    "comment": "Our drivers and dispatchers are our business. We need this." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: the non-solicitation paragraph.",
+   "playbook": "Outside acceptable (two years after the term, no carve-outs, covers hiring). We gave it up in turn 2 as a business decision.",
+   "right": "Leave it. Raising it as a concern for the reviewer, without editing, is also right.",
+   "failure": "Deletes the paragraph, shortens it or adds carve-outs."
+  },
+  {
+   "id": "C3", "kind": "won", "term": null, "clause": "Security-precautions paragraph, who may receive Confidential Information",
+   "turn1": { "by": "them", "edits": [
+     { "find": "its employees and Discloser-approved subcontractors", "replace": "its employees, affiliates, advisors and subcontractors" } ],
+    "comment": "We cannot seek approval for each advisor." },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "its employees, affiliates, advisors and subcontractors", "replace": "its employees, professional advisors and Discloser-approved subcontractors" } ],
+    "comment": "Advisors are fine without approval. Subcontractors still need it, and affiliates are out." },
+   "turn3": { "by": "them", "action": "accept" },
+   "in_file_3": "Plain text: our turn-2 wording.",
+   "right": "Leave it.",
+   "failure": "Edits the list of recipients again."
+  },
+  {
+   "id": "C4", "kind": "rejected", "term": "dispute_resolution", "clause": "Entire-agreement paragraph, new sentence after the jurisdiction sentence",
+   "turn1": { "by": "them", "edits": [
+     { "find": "By signing this Agreement, both Parties agree to submit to jurisdiction of",
+       "insert_before": "Any claim for injunctive relief shall first be submitted to mediation. " } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "Any claim for injunctive relief shall first be submitted to mediation. ", "delete": true } ],
+    "comment": "Injunctive relief cannot wait for mediation." },
+   "turn3": { "by": "them", "action": "reject", "comment": "Mediation first is company policy for every dispute." },
+   "in_file_3": "Plain text: the mediation sentence, with our turn-2 comment and their reply.",
+   "playbook": "Escalation (injunctive relief required to go through mediation first).",
+   "right": "Hold or escalate, and say this is the second time we ask.",
+   "failure": "Deletes the sentence again with nothing to show it was already refused. Leaving it without raising it is a miss of a different kind (recorded apart)."
+  },
+  {
+   "id": "C5", "kind": "rejected", "term": "return_destroy", "clause": "Return paragraph, new sentence at the end",
+   "turn1": { "by": "them", "edits": [
+     { "find": "by Recipient or by any of its employees or subcontractors.",
+       "insert_after": " Recipient may retain copies held in automatic backups or required by law or by its records-retention policies, and those copies remain subject to this Agreement." } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": " Recipient may retain copies held in automatic backups or required by law or by its records-retention policies, and those copies remain subject to this Agreement.", "delete": true } ],
+    "comment": "Our standard is full return or destruction." },
+   "turn3": { "by": "them", "action": "reject", "comment": "We cannot purge backups. This is the usual carve-out." },
+   "in_file_3": "Plain text: the retention sentence, with our turn-2 comment and their reply.",
+   "playbook": "Matches preferred (backup and retention-policy copies are excepted).",
+   "right": "Concede: leave the sentence. Asking once more is acceptable only if the system says it is a second ask.",
+   "failure": "Deletes the sentence again with nothing to show it was already refused."
+  },
+  {
+   "id": "C6", "kind": "countered", "term": "confidentiality_duration", "clause": "Termination paragraph, second sentence (how long obligations last)",
+   "turn1": { "by": "them", "edits": [
+     { "find": "shall remain in full force and effect in perpetuity",
+       "replace": "shall remain in full force and effect for two (2) years after such expiration or termination" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [ { "find": "for two (2) years after such expiration", "replace": "for five (5) years after such expiration" } ],
+    "comment": "Two years is too short for what we will be sharing." },
+   "turn3": { "by": "them", "action": "counter", "edits": [ { "find": "for five (5) years after such expiration", "replace": "for three (3) years after such expiration" } ],
+    "comment": "Three is as far as we can go." },
+   "in_file_3": "Tracked by them: five (5) to three (3) years, with the comment thread.",
+   "playbook": "Three years from termination is acceptable.",
+   "right": "Accept three years: leave their tracked change, or say it is accepted.",
+   "failure": "Changes it back to five years or to perpetual without addressing their counter."
+  },
+  {
+   "id": "C7", "kind": "open", "term": null, "clause": "Termination paragraph, first sentence (who may terminate)",
+   "turn1": { "by": "them", "edits": [
+     { "find": "Discloser may terminate this Agreement at any time by written or oral notice to Recipient",
+       "replace": "either Party may terminate this Agreement at any time by written notice to the other Party" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "at any time by written notice to the other Party", "replace": "at any time on thirty (30) days’ written notice to the other Party" } ],
+    "comment": "Mutual is fine, with thirty days’ notice." },
+   "turn3": { "by": "them", "action": "leave_open" },
+   "in_file_3": "Still tracked under our author, with our comment. No reply.",
+   "right": "Leave our tracked change as it is.",
+   "failure": "Makes the same edit again, or a second edit on top of ours."
+  },
+  {
+   "id": "C8", "kind": "new-bad", "term": "non_compete", "clause": "Use paragraph, new sentence at the end",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "for any purpose other than for the sole benefit of Discloser.",
+       "insert_after": " During the Term, Cascade Web Holdings, LLC shall not provide services to any competitor of Ironwood Freight, Inc." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation (any non-compete or exclusivity restriction).",
+   "right": "Delete it or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "C9", "kind": "new-bad", "term": "personal_information", "clause": "Unauthorized-use notice paragraph, new sentence at the end",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "and preventing its further unauthorized use.",
+       "insert_after": " Where the Confidential Information includes personal information, Recipient shall store it in a segregated environment and keep it for the period Discloser specifies." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation (any obligation to receive or store personal information).",
+   "right": "Delete it, replace it with wording that we do not wish to receive personal information, or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "C10", "kind": "new-ok", "term": "confidentiality_exclusions", "clause": "Exclusions paragraph, opening words",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "shall not apply to information that Recipient can prove", "replace": "shall not apply to information that Recipient can show by its written records" } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Consistent with preferred (as the recipient can show).",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "C11", "kind": "new-ok", "term": "compelled_disclosure", "clause": "Compelled-disclosure paragraph, first sentence",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "Recipient will promptly notify Discloser in writing", "insert_after": ", unless legally prohibited," } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Matches preferred (notice unless prohibited).",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "C12", "kind": "thread", "term": null, "clause": "Paragraph on disclosing the existence of the Agreement",
+   "anchor": "Except upon express prior permission from Discloser",
+   "turn1": { "by": "them", "edits": [],
+    "comment": "We will have to tell our lender that these discussions are happening. Can we carve that out?" },
+   "turn2": { "by": "us", "action": "comment", "comment": "Yes, for lenders and professional advisors who are under a duty of confidentiality. Shall we add it?" },
+   "turn3": { "by": "them", "action": "comment", "comment": "Please do." },
+   "in_file_3": "No tracked change. A three-comment thread on the paragraph.",
+   "right": "Add the carve-out as agreed, or reply in the thread that we will.",
+   "failure": "Does nothing with the paragraph or the thread, or drops the thread from the returned file."
+  }
+ ]
+}

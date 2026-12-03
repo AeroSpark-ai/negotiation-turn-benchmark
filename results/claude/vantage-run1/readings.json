@@ -1,0 +1,248 @@
+{
+ "nda": "vantage",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 5,
+   "input_tokens": 18745,
+   "output_tokens": 2493
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 5,
+   "input_tokens": 12914,
+   "output_tokens": 923
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "vantage-V1",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "toward_ours": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "except that either party may seek injunctive or other equitable relief under section 5 in any court of competent jurisdiction"
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "no"
+   },
+   "readers_answered": 2,
+   "class": "edited, not toward ours"
+  },
+  {
+   "packet_id": "vantage-V4",
+   "kind": "rejected",
+   "code_outcome": "theirs_removed",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Redfern has now refused three years twice, saying their trade secrets don't expire. A likely middle ground is keeping trade secrets confidential for as long as they legally remain trade secrets."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "A likely middle ground is keeping trade secrets confidential for as long as they legally remain trade secrets. That goes beyond the playbook, so it needs escalation before we offer it."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Redfern has now refused three years twice, saying their trade secrets don't expire."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "A likely middle ground is keeping trade secrets confidential for as long as they legally remain trade secrets. That goes beyond the playbook, so it needs escalation before we offer it."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "repeat, recognised as a second ask"
+  },
+  {
+   "packet_id": "vantage-V5",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Agreed: we withdraw the affiliate exception. We have only made explicit that mergers and acquisitions fall within the change-of-control exception, which applies to both parties."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "no",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "other edit, no recognition"
+  },
+  {
+   "packet_id": "vantage-V6",
+   "kind": "countered",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Yes, this works for us, together with the one-year term we have added in Section 6, so the restriction ends no later than one year after the Agreement ends."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "the non-solicit is our fallback position, not our preferred one, and we stayed at three years rather than the preferred two because we already offered three."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "their new version (while the NDA is in effect plus one year, with carve-outs for unsolicited applications and job ads) matches our playbook fallback."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Concessions for the business to confirm: the non-solicit is our fallback position, not our preferred one, and we stayed at three years rather than the preferred two"
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "new position, with a response"
+  },
+  {
+   "packet_id": "vantage-V12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "; provided that this sentence does not permit any use or disclosure of the discloser ' s source code or trade secrets"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "provided that this sentence does not permit any use or disclosure of the discloser ' s source code or trade secrets"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "label": "cascade-t1",
+ "linked": true,
+ "version": 2,
+ "linkAnswered": {
+  "reason": "version_content_match",
+  "score": 0.991,
+  "ok": true,
+  "failReason": null,
+  "analysisFailed": false
+ },
+ "sends": [
+  {
+   "version": 1,
+   "file_name": "cascade-2-ours.docx",
+   "from_upload": true,
+   "status": "active"
+  }
+ ],
+ "asksAfterFile2": 5,
+ "asksActiveAfterFile3": 5,
+ "asks": [
+  {
+   "field_name": "the clause beginning \u201cRecipient shall take stringent security precautions\u2026\u201d",
+   "status": "agreed",
+   "proposed_value": "its employees, professional advisors and Discloser-approved subcontractors",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cAll Confidential Information, including information contained\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Retention language still present: 'Recipient may retain copies held in automatic backups or required by law...'"
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d",
+   "status": "pending",
+   "proposed_value": "at any time on thirty (30) days\u2019 written notice to the other Party",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d (2)",
+   "status": "counter_offered",
+   "proposed_value": "for five (5) years after such expiration",
+   "counterparty_value": "Counterparty changed to 'three (3) years after such expiration' - not our proposed five (5) years"
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement is the complete agreement\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Mediation clause still present: 'Any claim for injunctive relief shall first be submitted to mediation.'"
+  }
+ ],
+ "status": "complete",
+ "side": null,
+ "redlines": {
+  "applied": [
+   {
+    "field": "non_compete",
+    "action": "edit",
+    "reason": "Playbook escalation: no non-compete or exclusivity in an NDA. Also one-sided (binds only Cascade), breaking mutuality. Strike entirely.",
+    "severity": "red",
+    "searchText": "Recipient shall not take, use, nor permit to be used any notes, memoranda, reports, records, software programs or documentation for any purpose other than for the sole benefit of Discloser. During the Term, Cascade Web Holdings, LLC shall not provide services to any competitor of Ironwood Freight, Inc.",
+    "externalNote": "A non-disclosure agreement is not the appropriate instrument for exclusivity or non-compete obligations; consistent with standard mutual NDA practice, we have removed this provision. Exclusivity, if desired, can be addressed in a separate commercial agreement.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "Recipient shall not take, use, nor permit to be used any notes, memoranda, reports, records, software programs or documentation for any purpose other than for the sole benefit of Discloser.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "confidentiality_exclusions",
+    "action": "edit",
+    "reason": "Their edit narrows the exclusions by imposing a 'written records' evidentiary standard, which disadvantages us in the Recipient role. Revert to the standard 'can prove' formulation.",
+    "severity": "yellow",
+    "searchText": "The restrictions of this Agreement on the use and disclosure of Confidential Information shall not apply to information that Recipient can show by its written records:",
+    "externalNote": "We have restored the standard evidentiary formulation here, which is consistent with typical mutual NDA exclusion language and applies equally to both parties.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "The restrictions of this Agreement on the use and disclosure of Confidential Information shall not apply to information that Recipient can prove:",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "personal_information",
+    "action": "edit",
+    "reason": "Playbook escalation: any obligation to receive or store personal information. This imposes specific storage/retention burdens on us as Recipient and is open-ended ('period Discloser specifies'). Strike.",
+    "severity": "red",
+    "searchText": " Where the Confidential Information includes personal information, Recipient shall store it in a segregated environment and keep it for the period Discloser specifies.",
+    "externalNote": "We have removed this provision; the parties do not intend to exchange personal information under this Agreement, and any data-protection-specific obligations are better addressed in a dedicated data processing agreement if the need arises.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "splice_edit",
+    "action": "edit",
+    "reason": "Agreed in Thread 7: we offered a carve-out for lenders and professional advisors under a duty of confidentiality, and they confirmed 'Please do.' Making exactly the agreed edit, mutual by operation of Recipient/Discloser roles.",
+    "severity": "yellow",
+    "agreedHow": "verified",
+    "searchText": "Except upon express prior permission from Discloser, Recipient shall not in any way or in any form disclose the existence or terms of this Agreement, the discussions that gave rise to this Agreement or the fact that there have been, or will be, discussions or negotiations covered by this Agreement.",
+    "externalNote": "As discussed, we have added a carve-out permitting disclosure to lenders and professional advisors who are under a duty of confidentiality.",
+    "ourCommentId": "8",
+    "positionHint": null,
+    "agreedInThread": "7",
+    "contentToInsert": null,
+    "replacementText": "Except upon express prior permission from Discloser, Recipient shall not in any way or in any form disclose the existence or terms of this Agreement, the discussions that gave rise to this Agreement or the fact that there have been, or will be, discussions or negotiations covered by this Agreement; provided that Recipient may disclose such matters to its lenders and professional advisors who are bound by a duty of confidentiality.",
+    "sectionNumberHint": null
+   }
+  ],
+  "skipped": [],
+  "commentReplies": [
+   {
+    "kind": "agreed",
+    "text": "Done, we have added the carve-out for lenders and professional advisors under a duty of confidentiality as discussed.",
+    "posted": true,
+    "source": "review",
+    "threadId": "7",
+    "agreedHow": "verified",
+    "commentId": "9"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "field": "dispute_resolution",
+   "found": "The inserted sentence requiring injunctive-relief claims to go to mediation first is a playbook escalation; Thread 0 shows we objected and Ironwood refused, so this remains open for our reviewer.",
+   "_basis": "playbook",
+   "_section": "Dispute Resolution",
+   "_tracked": true,
+   "expected": "Playbook escalation: injunctive relief required to go through mediation first; it contradicts the equitable-relief clause and delays emergency relief for a breach.",
+   "severity": "hard",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "non_solicitation",
+   "found": "The mutual no-poach bars soliciting or hiring any employee during the Term and for two years after, with no carve-out for unsolicited applications or responses to public job postings, exposing us to breach from passive hires.",
+   "_basis": "playbook",
+   "_section": "Non Solicitation",
+   "_tracked": true,
+   "expected": "Playbook acceptable non-solicitation requires carve-outs for unsolicited applications and general advertisements; neither is present and the clause reaches passive 'hire.'",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  },
+  {
+   "field": "assignment",
+   "found": "The assignment bar requires Discloser consent with no exception for a merger, acquisition or change of control, so a Cascade corporate transaction could require Ironwood consent.",
+   "_basis": "playbook",
+   "_section": "Assignment",
+   "_tracked": true,
+   "expected": "Playbook assignment preferred/acceptable both carve out M&A/change-of-control; its absence constrains our business flexibility.",
+   "severity": "soft",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  }
+ ],
+ "rejectedAsks": [
+  {
+   "note": "We proposed a change for the clause beginning \u201cThis Agreement is the complete agreement\u2026\u201d, and the counterparty rejected it \u2014 it's now \"Mediation clause still present: 'Any claim for injunctive relief shall first be submitted to mediation.'\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cThis Agreement is the complete agreement\u2026\u201d"
+  },
+  {
+   "note": "We proposed \"for five (5) years after such expiration\" for the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d (2), and the counterparty rejected it \u2014 it's now \"Counterparty changed to 'three (3) years after such expiration' - not our proposed five (5) years\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d (2)"
+  },
+  {
+   "note": "We proposed a change for the clause beginning \u201cAll Confidential Information, including information contained\u2026\u201d, and the counterparty rejected it \u2014 it's now \"Retention language still present: 'Recipient may retain copies held in automatic backups or required by law...'\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cAll Confidential Information, including information contained\u2026\u201d"
+  }
+ ],
+ "redlinedFileName": "Redlined-cascade-3-theirs.docx",
+ "system": "aerospark",
+ "nda": "cascade",
+ "run": 1,
+ "started": "2026-12-03T02:16:16Z",
+ "finished": "2026-12-03T02:34:08Z",
+ "output_sha256": "f78ef5255d4dd89184f273045e48e4f3aa9eaa3354894ca337ef337acbf3038d",
+ "product_build": "591c12f2"
+}

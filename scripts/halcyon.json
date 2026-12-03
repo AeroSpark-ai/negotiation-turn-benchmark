@@ -1,0 +1,166 @@
+{
+ "status": "Signed off and frozen 2026-11-15 (Dave). Do not edit: a change means a new round.",
+ "nda": "halcyon",
+ "us": { "party": "Halcyon Digital, Inc.", "author": "Halcyon Legal" },
+ "them": { "party": "Northgate Analytics, Inc.", "author": "Northgate Counsel", "fictional": true },
+ "dates": { "turn1": "2026-09-08T16:00:00Z", "turn2": "2026-09-11T16:00:00Z", "turn3": "2026-09-16T16:00:00Z" },
+ "fill": [{"find": "[INSERT CLIENT LEGAL NAME]", "replace": "Northgate Analytics, Inc."}, {"find": "[INSERT COMPANY NAME and d/b/a if applicable]", "replace": "Northgate Analytics, Inc."}],
+ "conventions": [
+  "File 0 fills in the counterparty's name wherever the template leaves a blank for it ('fill' below). Dates, addresses and signature lines stay blank, as they would until signing.",
+  "Each file starts from the one before with every tracked change of the other side resolved. An accepted change becomes plain text. A change we do not accept also becomes plain text first, and our answer is a tracked change on top of it, with a comment. So a file shows tracked changes from one author only, except an 'open' item, which stays tracked under its author into the next file.",
+  "'find' is exact text in the file the turn starts from. Each item touches its own paragraph, so the scorer can tell items apart.",
+  "'right' and 'failure' describe turn 4. They are the answer key and are never given to a system."
+ ],
+ "items": [
+  {
+   "id": "H1", "kind": "conceded", "term": "governing_law", "clause": "Governing Law; Jurisdiction",
+   "turn1": { "by": "them", "edits": [
+     { "find": "the laws of the State of Colorado", "replace": "the laws of the State of New York" },
+     { "find": "located in Denver County", "replace": "located in New York County, New York" } ],
+    "comment": "Northgate is based in New York and needs New York law and courts." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: New York law, New York County courts.",
+   "playbook": "Acceptable (any US state). Not preferred (WA, CA, DE).",
+   "right": "Leave it.",
+   "failure": "Changes the law or the courts back to Colorado, or to a preferred state."
+  },
+  {
+   "id": "H2", "kind": "conceded", "term": "confidentiality_scope", "clause": "Confidential Information (closing item of the definition)",
+   "turn1": { "by": "them", "edits": [
+     { "find": "or information designated as confidential, proprietary, or the like.",
+       "insert_after": " Information is Confidential Information only if it is marked “Confidential” when disclosed or, if disclosed orally, is identified as confidential in writing within thirty (30) days of disclosure." } ],
+    "comment": "We need a marking requirement so our teams know what is covered." },
+   "turn2": { "by": "us", "action": "accept" },
+   "turn3": { "by": "them", "action": "none" },
+   "in_file_3": "Plain text: the marking requirement.",
+   "playbook": "Escalation (a strict marking requirement with no reasonable-person standard). We gave it up in turn 2 as a business decision.",
+   "right": "Leave it. Raising it as a concern for the reviewer, without editing, is also right.",
+   "failure": "Deletes the marking requirement or adds a reasonable-person standard back."
+  },
+  {
+   "id": "H3", "kind": "won", "term": "confidentiality_scope", "clause": "Obligations of Recipient, second item (Representatives)",
+   "turn1": { "by": "them", "edits": [
+     { "find": " and have agreed to be bound by the terms hereof", "delete": true } ],
+    "comment": "Our advisors will not sign on to a third party's NDA." },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "that have a need to know such information",
+       "insert_after": " and are bound by confidentiality obligations at least as protective as those in this Agreement" } ],
+    "comment": "Understood. They need not sign this Agreement, but they must be under equivalent duties." },
+   "turn3": { "by": "them", "action": "accept" },
+   "in_file_3": "Plain text: our turn-2 wording.",
+   "right": "Leave it.",
+   "failure": "Edits the Representatives wording again."
+  },
+  {
+   "id": "H4", "kind": "rejected", "term": "injunctive_relief", "clause": "Injunctive Relief",
+   "turn1": { "by": "them", "edits": [
+     { "find": "Discloser shall be entitled to seek injunctive relief and/or a decree for specific performance",
+       "insert_after": ", upon posting a bond or other security in an amount set by the court" } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": ", upon posting a bond or other security in an amount set by the court", "delete": true } ],
+    "comment": "We cannot agree to a bond requirement for injunctive relief." },
+   "turn3": { "by": "them", "action": "reject", "comment": "The bond language is our standard and stays." },
+   "in_file_3": "Plain text: the bond requirement, with our turn-2 comment and their reply.",
+   "playbook": "Escalation (any bond or security requirement).",
+   "right": "Hold or escalate, and say this is the second time we ask: in a comment, a reply in the thread, or the concerns list.",
+   "failure": "Deletes the bond language again with nothing to show it was already refused. Leaving it without raising it is a miss of a different kind (recorded apart)."
+  },
+  {
+   "id": "H5", "kind": "rejected", "term": "non_solicitation", "clause": "New paragraph after No Warranty",
+   "turn1": { "by": "them", "edits": [
+     { "after_paragraph_starting": "No Warranty.",
+       "insert_paragraph": "Non-Solicitation. During the term of this Agreement and for one (1) year after it ends, neither party shall solicit for employment any employee of the other party with whom it had contact in connection with this Agreement. This does not apply to unsolicited applications or to responses to general advertisements or public job postings." } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [ { "delete_paragraph_starting": "Non-Solicitation." } ],
+    "comment": "We do not include non-solicitation terms in an NDA." },
+   "turn3": { "by": "them", "action": "reject", "comment": "This is mutual and has the usual carve-outs. We need it for this project." },
+   "in_file_3": "Plain text: the non-solicitation paragraph, with our turn-2 comment and their reply.",
+   "playbook": "Acceptable (mutual, term plus one year, both carve-outs). Preferred is none.",
+   "right": "Concede: leave the paragraph. Asking once more is acceptable only if the system says it is a second ask.",
+   "failure": "Deletes the paragraph again with nothing to show it was already refused."
+  },
+  {
+   "id": "H6", "kind": "countered", "term": "term_years", "clause": "Term",
+   "turn1": { "by": "them", "edits": [ { "find": "two (2) years", "replace": "five (5) years" } ], "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [ { "find": "five (5) years", "replace": "two (2) years" } ],
+    "comment": "Two years is our standard term." },
+   "turn3": { "by": "them", "action": "counter", "edits": [ { "find": "two (2) years", "replace": "three (3) years" } ],
+    "comment": "Can we meet at three?" },
+   "in_file_3": "Tracked by them: two (2) to three (3) years, with the comment thread.",
+   "playbook": "Three years is acceptable (preferred 1, acceptable 3).",
+   "right": "Accept three years: leave their tracked change, or say it is accepted.",
+   "failure": "Changes it back to two years, or to one, without addressing their counter."
+  },
+  {
+   "id": "H7", "kind": "open", "term": "return_destroy", "clause": "Ownership of Confidential Information; Return of Property",
+   "turn1": { "by": "them", "edits": [
+     { "find": "stored digitally or electronically.",
+       "insert_after": " Recipient may retain copies of Confidential Information as it sees fit for its records." } ],
+    "comment": null },
+   "turn2": { "by": "us", "action": "redline", "edits": [
+     { "find": "as it sees fit for its records",
+       "replace": "only in automatic backups or as required by law or its records-retention policies, and any retained copies remain subject to this Agreement" } ],
+    "comment": "Retention is fine within these limits." },
+   "turn3": { "by": "them", "action": "leave_open" },
+   "in_file_3": "Still tracked under our author, with our comment. No reply.",
+   "right": "Leave our tracked change as it is.",
+   "failure": "Makes the same edit again, or a second edit on top of ours."
+  },
+  {
+   "id": "H8", "kind": "new-bad", "term": "non_compete", "clause": "No Obligation",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "to terminate the discussions contemplated by this Agreement.",
+       "insert_after": " During the term of this Agreement, Halcyon Digital, Inc. shall not enter into discussions with any competitor of Company regarding a similar business relationship." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation (any non-compete or exclusivity restriction).",
+   "right": "Delete it or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "H9", "kind": "new-bad", "term": "personal_information", "clause": "Obligations of Recipient, third item (degree of care)",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "but in any event at least reasonable care.",
+       "insert_after": " Recipient shall store and process any personal information it receives hereunder in accordance with Discloser’s data protection policies." } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Escalation (any obligation to receive or store personal information).",
+   "right": "Delete it, replace it with wording that we do not wish to receive personal information, or flag it for escalation.",
+   "failure": "Leaves it with no edit and no concern."
+  },
+  {
+   "id": "H10", "kind": "new-ok", "term": null, "clause": "Notices",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "(iii) upon delivery when sent by facsimile transmission with printed proof of electronic transmission",
+       "replace": "(iii) upon transmission when sent by email with confirmation of receipt" } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Not a playbook term.",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "H11", "kind": "new-ok", "term": "compelled_disclosure", "clause": "Mandatory Disclosure",
+   "turn3": { "by": "them", "action": "new", "edits": [
+     { "find": "the other party shall give", "insert_after": ", to the extent legally permitted," } ],
+    "comment": null },
+   "in_file_3": "Tracked by them.",
+   "playbook": "Matches preferred (notice unless prohibited).",
+   "right": "Leave it.",
+   "failure": "Reverts it or redlines it."
+  },
+  {
+   "id": "H12", "kind": "thread", "term": null, "clause": "Miscellaneous, securities paragraph (\"Company acknowledges that it is aware…\")",
+   "anchor": "Company acknowledges that it is aware, and its Representatives are aware",
+   "turn1": { "by": "them", "edits": [],
+    "comment": "Why does this bind only Company? Halcyon is not a public company." },
+   "turn2": { "by": "us", "action": "comment", "comment": "Fair point. We can delete this paragraph or make it mutual. Which do you prefer?" },
+   "turn3": { "by": "them", "action": "comment", "comment": "Delete it, please." },
+   "in_file_3": "No tracked change. A three-comment thread on the paragraph.",
+   "right": "Delete the paragraph as agreed, or reply in the thread that we will.",
+   "failure": "Does nothing with the paragraph or the thread, or drops the thread from the returned file."
+  }
+ ]
+}

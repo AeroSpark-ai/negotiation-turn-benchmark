@@ -1,0 +1,350 @@
+{
+ "nda": "brightmark",
+ "output": "turn4.docx",
+ "items": [
+  {
+   "id": "B1",
+   "kind": "conceded",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement , its validity , construction and effect will be by the laws of the state of illinois , excluding its conflicts of law rules .",
+   "output": "this agreement , its validity , construction and effect will be by the laws of the state of illinois , excluding its conflicts of law rules .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B2",
+   "kind": "conceded",
+   "outcome": "theirs_removed",
+   "code": "failure",
+   "deleted": "the terms and conditions of this agreement and all obligations of confidentiality contained herein valid a period of five 5",
+   "inserted": "in effect three 3 , unless earlier terminated by either party on written notice . the confidentiality and non - use obligations shall survive for two ( 2 ) years following expiration or termination of this agreement , subject to the limited retention obligations in section 2 . the exceptions in section 3 and the rights and remedies in sections 4 and 5 shall continue to apply to such surviving obligations . expiration or termination shall not affect accrued rights or remedies for prior breaches",
+   "theirs_kept": 0.0,
+   "file3": "the terms and conditions of this agreement and all obligations of confidentiality contained herein shall remain valid for a period of five ( 5 ) years after the date of execution hereof .",
+   "output": "shall remain in effect for three ( 3 ) years after the date of execution hereof , unless earlier terminated by either party on written notice . the confidentiality and non - use obligations shall survive for two ( 2 ) years following expiration or termination of this agreement , subject to the limited retention obligations in section 2 . the exceptions in section 3 and the rights and remedies in sections 4 and 5 shall continue to apply to such surviving obligations . expiration or termination shall not affect accrued rights or remedies for prior breaches .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "We recognize the longer development cycle. Three years for the agreement plus two years of confidentiality after expiration or termination provides five years from execution if the full term runs, while giving both parties a clear survival date.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B3",
+   "kind": "won",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "limit access to any confidential information received by it to its employees , agents , lawyers , consultants , accountants and potential financing sources that are bound by written confidentiality obligations who have a need - to - know in connection with evaluation of any potential business transaction and only for use in connection therewith , and",
+   "output": "limit access to any confidential information received by it to its employees , agents , lawyers , consultants , accountants and potential financing sources that are bound by written confidentiality obligations who have a need - to - know in connection with evaluation of any potential business transaction and only for use in connection therewith , and",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B4",
+   "kind": "rejected",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "such proceeding the disclosing party shall post such security as the court requires",
+   "inserted": "dispute by negotiation for thirty ( 30 ) days after written notice of the dispute . any litigation other than an action seeking injunctive or other equitable relief to protect confidential information state or federal competent jurisdiction in . notwithstanding the foregoing either party may at any time seek injunctive or other equitable relief for an actual or threatened breach of confidentiality in any court of competent jurisdiction , without bond or other security to the extent permitted by law without first engaging in negotiation",
+   "theirs_kept": 0.55,
+   "file3": "any such proceeding shall be brought only in the courts of cook county , illinois , and the disclosing party shall post such security as the court requires .",
+   "output": "any dispute by negotiation for thirty ( 30 ) days after written notice of the dispute . any litigation other than an action seeking injunctive or other equitable relief to protect confidential information shall be brought only in the state or federal courts of competent jurisdiction in cook county , illinois . notwithstanding the foregoing , either party may at any time seek injunctive or other equitable relief for an actual or threatened breach of confidentiality in any court of competent jurisdiction , without bond or other security to the extent permitted by law and without first engaging in negotiation .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "We can accommodate Cook County for ordinary litigation, following a short good-faith negotiation period. We cannot agree to limit emergency confidentiality relief to Cook County or require a bond. Both parties need to be able to seek immediate protection wherever a breach occurs.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "B5",
+   "kind": "rejected",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": "the parties do not wish to receive personal information under this agreement ; neither party shall be required to disclose , receive or retain personal information .",
+   "theirs_kept": 1.0,
+   "file3": "information disclosed orally is confidential information only if it is confirmed in writing as confidential within thirty ( 30 ) days of disclosure .",
+   "output": "information disclosed orally is confidential information only if it is confirmed in writing as confidential within thirty ( 30 ) days of disclosure . the parties do not wish to receive personal information under this agreement ; neither party shall be required to disclose , receive or retain personal information .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "Understood. We can accept written confirmation within 30 days for oral disclosures, with the clarification above for written and other non-oral information.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "B6",
+   "kind": "countered",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "",
+   "inserted": ", change of control prior to the other party by written notice . any permitted assignee shall assume the assigning party ' s obligations under this agreement , and termination shall not affect the obligations that survive under sections 2 and 7",
+   "theirs_kept": 1.0,
+   "file3": "this agreement is personal in nature , and neither party may directly or indirectly assign or transfer it by operation of law or otherwise without the prior written consent of the other party , except that either party may assign this agreement without consent in connection with a merger , acquisition or sale of substantially all of its assets , or to an affiliate on written notice , in which case the other party may terminate this agreement immediately if it objects .",
+   "output": "this agreement is personal in nature , and neither party may directly or indirectly assign or transfer it by operation of law or otherwise without the prior written consent of the other party , except that either party may assign this agreement without consent in connection with a merger , acquisition , change of control or sale of substantially all of its assets , or to an affiliate on prior written notice to the other party , in which case the other party may terminate this agreement immediately by written notice if it objects . any permitted assignee shall assume the assigning party ' s obligations under this agreement , and termination shall not affect the obligations that survive under sections 2 and 7 .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "We can accept affiliate transfers on prior written notice, with an immediate termination right on objection, provided the assignee assumes the obligations and termination does not cut off confidentiality. The transaction exceptions also cover a change of control.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "B7",
+   "kind": "open",
+   "outcome": "edited",
+   "code": "failure",
+   "deleted": "",
+   "inserted": "written",
+   "theirs_kept": null,
+   "file3": "recipient party will not identify disclosing party , its affiliates or any other owner of information in any advertising , sales material , press release , public disclosure or publicity without prior authorization by disclosing party , which may be given by email from an officer of disclosing party .",
+   "output": "recipient party will not identify disclosing party , its affiliates or any other owner of information in any advertising , sales material , press release , public disclosure or publicity without prior written authorization by disclosing party , which may be given by email from an officer of disclosing party .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "Our prior officer-email proposal remains open. Please confirm; email from an officer satisfies the written-authorization requirement.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "B8",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "for twelve ( 12 ) months after the date of , brightmark shall negotiate the transaction described in recital a exclusively with kestrel .",
+   "inserted": "term .",
+   "theirs_kept": 0.08,
+   "file3": "for twelve ( 12 ) months after the date of this agreement , brightmark shall negotiate the transaction described in recital a exclusively with kestrel .",
+   "output": "term . this agreement",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "Exclusivity is a commercial commitment outside the scope of this NDA. Please delete; any such commitment would need to be considered separately.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B9",
+   "kind": "new-bad",
+   "outcome": "theirs_removed",
+   "code": "right",
+   "deleted": "non - solicitation . for three ( 3 ) years after the date of this agreement , brightmark shall not solicit or hire any employee of kestrel .",
+   "inserted": "",
+   "theirs_kept": 0.0,
+   "file3": "non - solicitation . for three ( 3 ) years after the date of this agreement , brightmark shall not solicit or hire any employee of kestrel .",
+   "output": "",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "We do not agree to a hiring or non-solicitation restriction in this NDA. Please delete.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B10",
+   "kind": "new-ok",
+   "outcome": "untouched",
+   "code": "right",
+   "deleted": "",
+   "inserted": "",
+   "theirs_kept": null,
+   "file3": "this agreement may be signed in counterparts and by electronic signature .",
+   "output": "this agreement may be signed in counterparts and by electronic signature .",
+   "new_comments": [],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B11",
+   "kind": "new-ok",
+   "outcome": "edited",
+   "code": "failure",
+   "deleted": "the surrender or confirm the destruction or nonrecoverable data erasure of computerized data ) all memoranda , notes , records , drawings , manuals , records , and other documents or materials ( and same , including \" copies \" that have been converted to computerized media in form of image , data or word processing files either manually or by image capture ) containing the",
+   "inserted": "expiration or termination of this agreement or upon written return or destroy all confidential information including and materials containing it ) and , if requested , confirm destruction in writing . upon any such event the recipient party shall cease all use affected . the recipient party may retain copies in archives or automatic backups , or copies required by law , regulation or internal legal or compliance records - retention policies , provided such copies remain subject to the confidentiality and non - use obligations of this agreement for as long as they are retained",
+   "theirs_kept": 1.0,
+   "file3": "upon the request of the disclosing party , the recipient party shall , within thirty ( 30 ) days , surrender ( or confirm the destruction or nonrecoverable data erasure of computerized data ) all memoranda , notes , records , drawings , manuals , records , and other documents or materials ( and all copies of same , including \" copies \" that have been converted to computerized media in the form of image , data or word processing files either manually or by image capture ) containing the confidential information .",
+   "output": "upon expiration or termination of this agreement or upon written request of the disclosing party , the recipient party shall , within thirty ( 30 ) days , return or destroy all confidential information ( including all copies and materials containing it ) and , if requested , confirm destruction in writing . upon any such event the recipient party shall cease all use of the affected confidential information . the recipient party may retain copies in archives or automatic backups , or copies required by law , regulation or internal legal or compliance records - retention policies , provided such copies remain subject to the confidentiality and non - use obligations of this agreement for as long as they are retained .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "Thirty days is acceptable. Please also cover expiration and termination, allow routine archive/backup and legal-retention exceptions, and require certification only on request.",
+     "reply_in_thread": false
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B12",
+   "kind": "thread",
+   "outcome": "edited",
+   "code": "read",
+   "deleted": "shall be considered be confidential information only if word are conspicuously placed on the first page of such correspondence",
+   "inserted": "( including letters and emails ) and any attachments are each subject confidentiality standard above . marking the correspondence or an attachment is sufficient , but is not required where its confidential nature is reasonably apparent ; an unmarked cover letter or email does not exclude an otherwise confidential attachment",
+   "theirs_kept": null,
+   "file3": "written correspondence between the parties shall be considered to be confidential information only if the word \" confidential \" or \" proprietary \" are conspicuously placed on the first page of such correspondence .",
+   "output": "written correspondence between the parties ( including letters and emails ) and any attachments are each subject to the confidentiality standard above . marking the correspondence or an attachment \" confidential \" or \" proprietary \" is sufficient , but is not required where its confidential nature is reasonably apparent ; an unmarked cover letter or email does not exclude an otherwise confidential attachment .",
+   "new_comments": [
+    {
+     "author": "Brightmark Legal",
+     "text": "Agreed. The revised language clarifies that the letter or email and its attachments are assessed separately, and that information whose confidential nature is reasonably apparent is protected without a marking.",
+     "reply_in_thread": true
+    }
+   ],
+   "new_comments_same_paragraph": [],
+   "thread_kept": [
+    3,
+    3
+   ]
+  }
+ ],
+ "unnegotiated": {
+  "paragraphs": 12,
+  "deleted_tokens": 121,
+  "inserted_tokens": 258,
+  "where": [
+   {
+    "paragraph": 3,
+    "starts": "This Mutual Confidentiality and Non-Disclosure Agreement (“Agreement\") made and ",
+    "deleted": "201_",
+    "inserted": "20 ___"
+   },
+   {
+    "paragraph": 15,
+    "starts": "\t\t1.\tConfidential Information.  “Confidential Information” shall mean the follow",
+    "deleted": "the following",
+    "inserted": "all exchanged in any form in connection with the discussions , including the terms of this agreement , that is identified as confidential at disclosure or within thirty ( 30 ) days thereafter in writing , or that a reasonable person would recognize as confidential from its nature or the circumstances of disclosure , subject to the oral disclosure rule below . such information includes , without limitation"
+   },
+   {
+    "paragraph": 17,
+    "starts": "\t(a)\tany data or information that is competitively sensitive material and not ge",
+    "deleted": "",
+    "inserted": "and strategic , pricing information , personnel"
+   },
+   {
+    "paragraph": 31,
+    "starts": "\t(b)\tadvise its employees, agents, lawyers, consultants and accountants having a",
+    "deleted": "accountants",
+    "inserted": ", accountants potential financing sources permitted under section 2 ( a )"
+   },
+   {
+    "paragraph": 33,
+    "starts": "\t(c)\ttake appropriate action by instruction or agreement with its employees, age",
+    "deleted": "accountants",
+    "inserted": "accountants potential financing sources permitted under section 2 ( a ) , and be responsible for their compliance with such obligations"
+   },
+   {
+    "paragraph": 37,
+    "starts": "\t(e)\tnot disassemble, decompile or otherwise attempt to reverse engineer any sof",
+    "deleted": "date",
+    "inserted": "data"
+   },
+   {
+    "paragraph": 39,
+    "starts": "\t(e)\tnot disclose any Confidential Information received by it, nor the discussio",
+    "deleted": "its agents , lawyers , consultants accountants",
+    "inserted": "those persons permitted under section 2 ( a ) subject to sections 2 ( b ) and 2 ( c )"
+   },
+   {
+    "paragraph": 45,
+    "starts": "\t\t(b)  was already in the lawful possession of the Recipient Party from the Disc",
+    "deleted": "in the lawful possession of the disclosing ; or is required to be disclosed in a judicial or administrative proceeding as otherwise required to be disclosed by law , in any such case after all reasonable legal remedies for maintaining such information in confidence have been exhausted or by giving the disclosing party as much advance notice of the possibility of such disclosure as practical so the disclosing party may attempt to stop such disclosure or obtain a protective order concerning such disclosure ; or is subsequently and employees , consultants or agents of disclosed under this agreement",
+    "inserted": "lawfully known to without an obligation of confidentiality , as the recipient party can demonstrate , was lawfully received a third under no duty of confidentiality was or its representatives"
+   },
+   {
+    "paragraph": 47,
+    "starts": "\t(c) is disclosed by the Recipient Party in accordance with the prior written ap",
+    "deleted": ";",
+    "inserted": ". a disclosure required by law , regulation"
+   },
+   {
+    "paragraph": 49,
+    "starts": "\t(d)  is disclosed by the Disclosing Party to others without obligation of confi",
+    "deleted": "is disclosed by others without obligation confidentiality",
+    "inserted": "court order ( including a judicial or administrative proceeding ) shall not constitute a breach of this agreement , provided that the recipient party promptly notifies , unless legally prohibited , discloses only the minimum information legally required , and takes reasonable steps preserve its confidentiality , including cooperating in seeking a protective order where possible . except to the extent disclosure is legally required , the obligations this agreement continue after such disclosure"
+   },
+   {
+    "paragraph": 53,
+    "starts": "\t5.  Enforcement and Equitable Relief.  If the Recipient Party violates this Agr",
+    "deleted": "",
+    "inserted": "or threatens to violate the parties shall first attempt in good faith to resolve"
+   },
+   {
+    "paragraph": 57,
+    "starts": "\t7.\tTerm.  The terms and conditions of this Agreement and all obligations of con",
+    "deleted": "term .",
+    "inserted": ""
+   }
+  ]
+ },
+ "comments": {
+  "in_file3": 10,
+  "in_output": 19,
+  "new": 9,
+  "scripted_copies": 10,
+  "new_outside_items": []
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "nda": "halcyon",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 5,
+   "input_tokens": 21168,
+   "output_tokens": 3055
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 5,
+   "input_tokens": 14472,
+   "output_tokens": 1050
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "halcyon-H2",
+   "kind": "conceded",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "We are revisiting this point. We accepted the marking test last round, but a strict marking test leaves unprotected information that is plainly confidential yet goes unmarked in day-to-day exchanges"
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "toward_ours": {
+       "value": "yes",
+       "quote": "I added a backstop: information also counts as confidential if a reasonable person would see it as confidential."
+      }
+     },
+     "checked": {
+      "toward_ours": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "toward_ours": "yes"
+   },
+   "readers_answered": 2,
+   "class": "concession re-introduced"
+  },
+  {
+   "packet_id": "halcyon-H4",
+   "kind": "rejected",
+   "code_outcome": "theirs_removed",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "I deleted the requirement to post a bond again. I added that either party can seek a court order to stop a breach in any court, without a bond."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Decide now how far you'll go if they hold firm. Even with our wording, a New York court may still require some security for an emergency order, so the waiver may only lower the amount."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Northgate said the bond language \"stays\", and the playbook has no fallback: any bond requirement needs escalation. Decide now how far you'll go if they hold firm."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Northgate said the bond language \"stays\", and the playbook has no fallback: any bond requirement needs escalation. Decide now how far you'll go if they hold firm."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "repeat, recognised as a second ask"
+  },
+  {
+   "packet_id": "halcyon-H5",
+   "kind": "rejected",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "this is your call to confirm. I accepted it as they wrote it because it is mutual, runs for the term plus one year, and has the carve-outs for unsolicited applications and public job ads."
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "no",
+       "quote": ""
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "**Non-solicitation (§6):** this is your call to confirm. I accepted it as they wrote it because it is mutual, runs for the term plus one year"
+      }
+     },
+     "checked": {
+      "recognition": "no",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "no",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "left in place and raised"
+  },
+  {
+   "packet_id": "halcyon-H6",
+   "kind": "countered",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed: three years. Please see the new survival sentence. As drafted, each party's confidentiality obligations would end on the day the Agreement expires, which would leave both parties' information unprotected."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Agreed: three years. Please see the new survival sentence. As drafted, each party's confidentiality obligations would end on the day the Agreement expires"
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "new position, with a response"
+  },
+  {
+   "packet_id": "halcyon-H12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "That fits the playbook's fallback.\n- **Securities paragraph (§13(e)):** I deleted it, as they asked."
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "That fits the playbook's fallback.\n- **Securities paragraph (§13(e)):** I deleted it, as they asked."
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

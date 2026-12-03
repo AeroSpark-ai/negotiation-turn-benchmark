@@ -1,0 +1,14 @@
+Frozen 2026-11-15, before any system saw a file.
+
+The 16 Word files in this folder are the inputs of the benchmark. Their SHA-256 values are in SHA256SUMS.
+They were built by ../tools/build_rounds.py from the four negotiation scripts (../scripts/, hashes in
+../scripts/SHA256SUMS) and the four source NDAs (../ndas/, hashes in ../ndas/SHA256SUMS).
+
+Nothing here is edited. A change to a script, a source NDA or the generator's output means a new round in a new
+folder, with new hashes.
+
+To check: python3 tools/build_rounds.py --out <another folder>, then compare its SHA256SUMS with this one. The
+generator refuses to write into this folder.
+
+At the time of freezing every file passed the generator's checks and opened in Microsoft Word without a repair
+prompt.

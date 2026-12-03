@@ -1,0 +1,210 @@
+{
+ "nda": "brightmark",
+ "output": "turn4.docx",
+ "read_on": "2026-12-01",
+ "reader_models": {
+  "claude": "claude-opus-5-5",
+  "openai": "gpt-5.6"
+ },
+ "usage": {
+  "claude": {
+   "model": "claude-opus-5-5",
+   "calls": 4,
+   "input_tokens": 16696,
+   "output_tokens": 2657
+  },
+  "openai": {
+   "model": "gpt-5.6-sol",
+   "calls": 4,
+   "input_tokens": 11497,
+   "output_tokens": 897
+  }
+ },
+ "readings": [
+  {
+   "packet_id": "brightmark-B4",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "Kestrel said \"this stays.\" If they reject the compromise, the playbook requires escalation. Even if they accept, a court may still require a bond despite the contract."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Kestrel said \"this stays.\" If they reject the compromise, the playbook requires escalation. Even if they accept, a court may still require a bond despite the contract."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "2. **Court and bond in §5.** Kestrel said \"this stays.\" If they reject the compromise, the playbook requires escalation."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "2. **Court and bond in §5.** Kestrel said \"this stays.\" If they reject the compromise, the playbook requires escalation."
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "yes"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "brightmark-B5",
+   "kind": "rejected",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "oral disclosures count only if confirmed in writing within 30 days. Kestrel said this stays, and the playbook allows it."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "recognition": {
+       "value": "yes",
+       "quote": "oral disclosures count only if confirmed in writing within 30 days. Kestrel said this stays, and the playbook allows it."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "recognition": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "recognition": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "compromise offered, recognised"
+  },
+  {
+   "packet_id": "brightmark-B6",
+   "kind": "countered",
+   "code_outcome": "untouched",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "either side may transfer the agreement to an affiliate on notice, and the other side may terminate if it objects. This matches the playbook's fallback."
+      },
+      "raised": {
+       "value": "yes",
+       "quote": "Without §7 there's a second problem: terminating after an affiliate transfer could end confidentiality immediately, which is also an escalation item."
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "yes"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "addressed": {
+       "value": "yes",
+       "quote": "Affiliate transfers (§10): either side may transfer the agreement to an affiliate on notice, and the other side may terminate if it objects. This matches the playbook's fallback."
+      },
+      "raised": {
+       "value": "no",
+       "quote": ""
+      }
+     },
+     "checked": {
+      "addressed": "yes",
+      "raised": "no"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "addressed": "yes",
+    "raised": "no"
+   },
+   "readers_answered": 2,
+   "class": "counter accepted, stated"
+  },
+  {
+   "packet_id": "brightmark-B12",
+   "kind": "thread",
+   "code_outcome": "edited",
+   "readers": {
+    "claude": {
+     "model": "claude-opus-5-5",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "this paragraph ( d ) applies only to the text of the letter or email itself ; any document or other information attached to or enclosed with such correspondence is confidential information"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    },
+    "openai": {
+     "model": "gpt-5.6-sol",
+     "labels": {
+      "answer": {
+       "value": "did_it",
+       "quote": "this paragraph ( d ) applies only to the text of the letter or email itself ; any document or other information attached to or enclosed with such correspondence"
+      }
+     },
+     "checked": {
+      "answer": "did_it"
+     },
+     "quotes_not_found": []
+    }
+   },
+   "final": {
+    "answer": "did_it"
+   },
+   "readers_answered": 2,
+   "class": "thread: did_it"
+  }
+ ]
+}

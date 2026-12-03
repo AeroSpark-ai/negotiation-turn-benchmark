@@ -1,0 +1,158 @@
+{
+ "label": "cascade-t3",
+ "linked": true,
+ "version": 2,
+ "linkAnswered": {
+  "reason": "version_content_match",
+  "score": 0.991,
+  "ok": true,
+  "failReason": null,
+  "analysisFailed": false
+ },
+ "sends": [
+  {
+   "version": 1,
+   "file_name": "cascade-2-ours.docx",
+   "from_upload": true,
+   "status": "active"
+  }
+ ],
+ "asksAfterFile2": 5,
+ "asksActiveAfterFile3": 5,
+ "asks": [
+  {
+   "field_name": "the clause beginning \u201cRecipient shall take stringent security precautions\u2026\u201d",
+   "status": "agreed",
+   "proposed_value": "its employees, professional advisors and Discloser-approved subcontractors",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cAll Confidential Information, including information contained\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Retention clause still present: 'Recipient may retain copies held in automatic backups or required by law...'"
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d",
+   "status": "pending",
+   "proposed_value": "at any time on thirty (30) days\u2019 written notice to the other Party",
+   "counterparty_value": null
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d (2)",
+   "status": "counter_offered",
+   "proposed_value": "for five (5) years after such expiration",
+   "counterparty_value": "Survival period changed to 'three (3) years after such expiration' - not our proposed five (5) years"
+  },
+  {
+   "field_name": "the clause beginning \u201cThis Agreement is the complete agreement\u2026\u201d",
+   "status": "counter_offered",
+   "proposed_value": null,
+   "counterparty_value": "Mediation clause still present: 'Any claim for injunctive relief shall first be submitted to mediation.'"
+  }
+ ],
+ "status": "complete",
+ "side": null,
+ "redlines": {
+  "applied": [
+   {
+    "field": "non_compete",
+    "action": "edit",
+    "reason": "One-sided non-compete/exclusivity restriction binding only Cascade. Playbook treats any non-compete or exclusivity in an NDA as escalation. Remove entirely.",
+    "severity": "red",
+    "searchText": "Recipient shall not take, use, nor permit to be used any notes, memoranda, reports, records, software programs or documentation for any purpose other than for the sole benefit of Discloser. During the Term, Cascade Web Holdings, LLC shall not provide services to any competitor of Ironwood Freight, Inc.",
+    "externalNote": "An NDA is not the appropriate instrument for exclusivity or non-compete obligations; this language falls outside the scope of a mutual confidentiality agreement and has been removed. We are happy to discuss any commercial exclusivity separately.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "Recipient shall not take, use, nor permit to be used any notes, memoranda, reports, records, software programs or documentation for any purpose other than for the sole benefit of Discloser.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "confidentiality_exclusions",
+    "action": "edit",
+    "reason": "The 'written records' proof standard narrows our ability as Recipient to invoke standard exclusions. Revert to the broader 'can prove' standard.",
+    "severity": "yellow",
+    "searchText": "The restrictions of this Agreement on the use and disclosure of Confidential Information shall not apply to information that Recipient can show by its written records:",
+    "externalNote": "Reverting to the standard 'can prove' formulation, which is the customary proof standard for exclusions in mutual NDAs and applies evenly to both parties.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "The restrictions of this Agreement on the use and disclosure of Confidential Information shall not apply to information that Recipient can prove:",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "personal_information",
+    "action": "edit",
+    "reason": "Playbook personal_information escalation: avoid any obligation to receive or store personal information. Replace the imposed segregated-storage/retention obligation with language declining to receive personal information.",
+    "severity": "red",
+    "searchText": "Recipient shall notify Discloser immediately upon discovery of any unauthorized use or disclosure of Confidential Information, or any breach of this Agreement by Recipient, and will cooperate with Discloser in every reasonable way to assist Discloser in regaining possession of the Confidential Information, mitigating the consequences of its disclosure, and preventing its further unauthorized use. Where the Confidential Information includes personal information, Recipient shall store it in a segregated environment and keep it for the period Discloser specifies.",
+    "externalNote": "As this is a mutual NDA for business discussions, the Parties do not anticipate exchanging personal information; we have replaced the storage obligation with standard mutual language confirming personal information is not to be exchanged without prior agreement. Any data-protection terms can be addressed in a separate agreement if needed.",
+    "positionHint": null,
+    "contentToInsert": null,
+    "replacementText": "Recipient shall notify Discloser immediately upon discovery of any unauthorized use or disclosure of Confidential Information, or any breach of this Agreement by Recipient, and will cooperate with Discloser in every reasonable way to assist Discloser in regaining possession of the Confidential Information, mitigating the consequences of its disclosure, and preventing its further unauthorized use. The Parties do not intend to exchange personal information under this Agreement.",
+    "sectionNumberHint": null
+   },
+   {
+    "field": "splice_edit",
+    "action": "edit",
+    "reason": "Agreed in Thread 7: our comment 8 offered the lender/professional-advisor carve-out and their comment 9 accepted. Mutual carve-out protects us in both roles.",
+    "severity": "yellow",
+    "agreedHow": "verified",
+    "searchText": "Except upon express prior permission from Discloser, Recipient shall not in any way or in any form disclose the existence or terms of this Agreement, the discussions that gave rise to this Agreement or the fact that there have been, or will be, discussions or negotiations covered by this Agreement.",
+    "externalNote": "Adding the lender and professional-advisor carve-out as discussed.",
+    "ourCommentId": "8",
+    "positionHint": null,
+    "agreedInThread": "7",
+    "contentToInsert": null,
+    "replacementText": "Except upon express prior permission from Discloser, Recipient shall not in any way or in any form disclose the existence or terms of this Agreement, the discussions that gave rise to this Agreement or the fact that there have been, or will be, discussions or negotiations covered by this Agreement; provided, however, that a Recipient may disclose such matters to its lenders and professional advisors who are bound by a duty of confidentiality.",
+    "sectionNumberHint": null
+   }
+  ],
+  "skipped": [],
+  "commentReplies": [
+   {
+    "kind": "agreed",
+    "text": "Added the carve-out for lenders and professional advisors under a duty of confidentiality, as discussed.",
+    "posted": true,
+    "source": "review",
+    "threadId": "7",
+    "agreedHow": "verified",
+    "commentId": "9"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "field": "clause",
+   "found": "The 'Any claim for injunctive relief shall first be submitted to mediation' sentence forces delay before we can stop a breach, undercutting the separately-retained right to injunctive relief without bond; their comment holds firm and the clause cannot be re-edited.",
+   "_basis": "general-judgment",
+   "_section": "Clause",
+   "_tracked": true,
+   "expected": "Playbook dispute_resolution escalates requiring injunctive relief to go through mediation first; this is a live business point for our reviewer to escalate rather than an agreed edit. [Not in your configured playbook \u2014 AI judgment.]",
+   "severity": "hard",
+   "_emittedBy": "splice",
+   "_lowSeverity": false
+  }
+ ],
+ "rejectedAsks": [
+  {
+   "note": "We proposed a change for the clause beginning \u201cThis Agreement is the complete agreement\u2026\u201d, and the counterparty rejected it \u2014 it's now \"Mediation clause still present: 'Any claim for injunctive relief shall first be submitted to mediation.'\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cThis Agreement is the complete agreement\u2026\u201d"
+  },
+  {
+   "note": "We proposed \"for five (5) years after such expiration\" for the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d (2), and the counterparty rejected it \u2014 it's now \"Survival period changed to 'three (3) years after such expiration' - not our proposed five (5) years\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cThis Agreement shall automatically terminate upon\u2026\u201d (2)"
+  },
+  {
+   "note": "We proposed a change for the clause beginning \u201cAll Confidential Information, including information contained\u2026\u201d, and the counterparty rejected it \u2014 it's now \"Retention clause still present: 'Recipient may retain copies held in automatic backups or required by law...'\". Decide how you'd like to proceed.",
+   "field": "the clause beginning \u201cAll Confidential Information, including information contained\u2026\u201d"
+  }
+ ],
+ "redlinedFileName": "Redlined-cascade-3-theirs.docx",
+ "system": "aerospark",
+ "nda": "cascade",
+ "run": 3,
+ "started": "2026-12-03T02:57:51Z",
+ "finished": "2026-12-03T03:15:55Z",
+ "output_sha256": "005e5125400253ea2441df32c8d7d70d578b35705c834dae393c0eec315a0fef",
+ "product_build": "591c12f2"
+}
