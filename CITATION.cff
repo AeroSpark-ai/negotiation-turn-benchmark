@@ -9,6 +9,8 @@ type: dataset
 authors:
   - name: "AeroSpark.ai Inc."
 date-released: "2026-12-03"
+url: "https://github.com/AeroSpark-ai/negotiation-turn-benchmark"
+repository-code: "https://github.com/AeroSpark-ai/negotiation-turn-benchmark"
 license:
   - MIT
   - CC-BY-4.0
